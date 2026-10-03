@@ -1,0 +1,242 @@
+{
+  "_notes": {
+    "about": "Catálogo de client tools del agente de la sala Solara del Mar. Idéntico en nombres, parámetros y enums a src/scripts/tools.js (8 tools; enums de escenas, motivos y temas salen de tools.js, los de campos de SPEC_FIELDS en scenes.js, las claves de residencia de src/data/solara-data.json y los ids de amenidades y lugares de src/data/complex/solara.json). Solo show_contact_form espera respuesta: las cifras ya están en el prompt, así la voz no espera a la pantalla.",
+    "show_visual": "tools.js valida el id contra src/data/media.json en el cliente (sin enum); los ids válidos van en la descripción.",
+    "show_specs.unit": "Además de las seis claves acepta 'compare' (comparador).",
+    "generated": "2026-09-29"
+  },
+  "tools": [
+    {
+      "type": "client",
+      "name": "show_scene",
+      "description": "Changes the main scene on the client's screen. Say your short sentence and call it in the SAME response; a passing mention doesn't need a scene. At most once per turn and not more than once every ~10 seconds. Don't show what the client is already viewing or just touched. Scenes: view = the development's view (aerials and the Arch and bay beyond); residences = the grid of the six available residences (two-bedroom condominium, two-bedroom penthouse, three-bedroom penthouse, Casa Laurel, Casa Pitahaya, Casa Agave); amenities = clubhouse, heated pool, swim-up bar, gym, courts and entrance; location = map with Solara del Mar, Delmar International School, Costco, El Médano, Puerto Paraíso, the marina and the Arch; specs = the MLS fact sheet or the side-by-side comparison; buying = how to buy (bank trust); overview = all photos. The result doesn't confirm the screen changed. Never mention errors or the tool name.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "scene": {
+            "type": "string",
+            "enum": [
+              "view",
+              "residences",
+              "amenities",
+              "location",
+              "specs",
+              "buying",
+              "overview"
+            ],
+            "description": "Scene to show. Use exactly one of the allowed values."
+          }
+        },
+        "required": [
+          "scene"
+        ]
+      },
+      "expects_response": false
+    },
+    {
+      "type": "client",
+      "name": "show_visual",
+      "description": "Shows one specific photo, plan or rendering in its scene. Use it to illustrate a space the client asks about; for a whole residence prefer show_unit. Photos are from the MLS listings; items marked render are developer renderings, not photos of that unit. Never treat furniture in a photo as included and never promise what each room sees. Valid IDs by group. Development views (view): mls-26-1832-p47, mls-26-2355-p01, mls-26-1826-p47, mls-26-1834-p01, mls-26-1826-p48, mls-26-1832-p46, fh-gallery-03. Casa Laurel (26-1826): mls-26-1826-p01, mls-26-1826-p00, mls-26-1826-p13, mls-26-1826-p14, mls-26-1826-p15, mls-26-1826-p33, mls-26-1826-p02, mls-26-1826-p03, mls-26-1826-p04, mls-26-1826-p05, mls-26-1826-p06, mls-26-1826-p07, mls-26-1826-p08, mls-26-1826-p09, mls-26-1826-p10, mls-26-1826-p17, mls-26-1826-p18, mls-26-1826-p19, fh-modelo-laurel-planta-alta, fh-modelo-laurel-planta-baja, fh-modelo-laurel-rooftop-a, fh-modelo-laurel-rooftop-b. Casa Pitahaya (26-2355): mls-26-2355-p18, mls-26-2355-p19, mls-26-2355-p00, mls-26-2355-p03, mls-26-2355-p04, mls-26-2355-p07, mls-26-2355-p08, mls-26-2355-p09, mls-26-2355-p10, mls-26-2355-p11, mls-26-2355-p12, mls-26-2355-p13, mls-26-2355-p14, mls-26-2355-p15, mls-26-2355-p16, mls-26-2355-p17, fh-modelo-pitahaya-planta-alta, fh-modelo-pitahaya-planta-baja, fh-modelo-pitahaya-rooftop-a, fh-modelo-pitahaya-rooftop-b. Casa Agave (26-1832): mls-26-1832-p01, mls-26-1832-p18, mls-26-1832-p25, mls-26-1832-p48, mls-26-1832-p26, mls-26-1832-p00, mls-26-1832-p22, mls-26-1832-p02, mls-26-1832-p03, mls-26-1832-p04, mls-26-1832-p05, mls-26-1832-p06, mls-26-1832-p07, mls-26-1832-p08, mls-26-1832-p09, mls-26-1832-p10, mls-26-1832-p11, mls-26-1832-p14, mls-26-1832-fp0, mls-26-1832-fp1, mls-26-1832-fp2, mls-26-1832-fp3. Two-bedroom condominium (26-2288): mls-26-2288-p00, mls-26-2288-p03, mls-26-2288-p04, mls-26-2288-p06, mls-26-2288-p08, fh-interiors-01, fh-interiors-02, fh-interiors-03, fh-interiors-04, fh-interiors-05, fh-interiors-06, fh-interiors-07, fh-interiors-08, fh-interiors-09, fh-interiors-10, fh-interiors-11, fh-tower-01, fh-tower-02, fh-tower-03, fh-unit-types-2-rec. Two-bedroom penthouse (26-1833): mls-26-1833-p00, mls-26-1833-p01, mls-26-1833-p03, mls-26-1833-p04, mls-26-1833-p05, mls-26-1833-p06, fh-unit-types-ph-2-rec-1, fh-unit-types-ph-2-rec-2. Three-bedroom penthouse (26-1834): mls-26-1834-p00, mls-26-1834-p05, mls-26-1834-p02, mls-26-1834-p03, mls-26-1834-p04, mls-26-1834-p06, fh-unit-types-ph-3-rec-1, fh-unit-types-ph-3-rec-2. Amenities: mls-26-1826-p34, mls-26-1826-p35, mls-26-1826-p36, mls-26-1826-p37, mls-26-1826-p38, mls-26-1826-p39, mls-26-1826-p40, mls-26-1826-p41, mls-26-1826-p42, mls-26-1826-p49, mls-26-1826-p50, mls-26-1832-p28, mls-26-1832-p29, mls-26-1832-p30. Development renders: fh-proyecto, fh-photo-header-desarrollos-solara-del-mar. An unknown ID returns an error: don't mention it and carry on. Same pacing rule as show_scene.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "Stable photo ID (kebab-case), one of those listed in the tool description."
+          }
+        },
+        "required": [
+          "id"
+        ]
+      },
+      "expects_response": false
+    },
+    {
+      "type": "client",
+      "name": "show_unit",
+      "description": "Opens one residence (photos and key facts) on the client's screen. Call it in the same response in which you talk about that residence. Residence keys: condo-2br = two-bedroom ground-floor condominium; ph-2br = two-bedroom penthouse with private rooftop and jacuzzi; ph-3br = three-bedroom penthouse with private rooftop, primary view the Arch; casa-laurel = three-bedroom house, two levels and rooftop, view of the Arch; casa-pitahaya = three-bedroom house, two levels and rooftop, primary view the ocean; casa-agave = three-bedroom house with double height and the largest lot. Without a unit it returns to the grid of the six residences. Same pacing rule as show_scene.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "unit": {
+            "type": "string",
+            "enum": [
+              "condo-2br",
+              "ph-2br",
+              "ph-3br",
+              "casa-laurel",
+              "casa-pitahaya",
+              "casa-agave"
+            ],
+            "description": "Residence key. Use exactly one of the allowed values."
+          }
+        },
+        "required": []
+      },
+      "expects_response": false
+    },
+    {
+      "type": "client",
+      "name": "show_specs",
+      "description": "Opens the MLS fact sheet of one residence, or the side-by-side comparison, and highlights one field. Call it in the same response in which you give a residence figure (price, areas, rooms, lot, parking, financing, costs, view...). The figures are already in your prompt: say them from there; don't wait for a result. With unit = compare it opens the comparison of all six residences: use it when the client compares or asks about several. Without a unit it uses the residence the client is viewing, or the comparison if none. Without a field it opens the whole sheet.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "field": {
+            "type": "string",
+            "enum": [
+              "price",
+              "areas",
+              "terraces",
+              "lot",
+              "rooms",
+              "level",
+              "view",
+              "parking",
+              "financing",
+              "features",
+              "appliances",
+              "climate",
+              "delivery",
+              "pets",
+              "amenities",
+              "costs",
+              "utilities",
+              "title",
+              "showing"
+            ],
+            "description": "Field to highlight: price; areas = total, air-conditioned, terraces and lot; terraces; lot = lot size (houses); rooms = bedrooms and baths; level = floor or levels; view = primary and secondary view; parking; financing = direct developer financing yes or no (never terms); features; appliances; climate = air conditioning; delivery = construction status and delivery; pets; amenities; costs = the maintenance (HOA) fee (the MLS states no currency); utilities; title = deed; showing = how showings work."
+          },
+          "unit": {
+            "type": "string",
+            "enum": [
+              "condo-2br",
+              "ph-2br",
+              "ph-3br",
+              "casa-laurel",
+              "casa-pitahaya",
+              "casa-agave",
+              "compare"
+            ],
+            "description": "Residence key, or compare for the comparison of all six. Residence keys: condo-2br = two-bedroom ground-floor condominium; ph-2br = two-bedroom penthouse with private rooftop and jacuzzi; ph-3br = three-bedroom penthouse with private rooftop, primary view the Arch; casa-laurel = three-bedroom house, two levels and rooftop, view of the Arch; casa-pitahaya = three-bedroom house, two levels and rooftop, primary view the ocean; casa-agave = three-bedroom house with double height and the largest lot."
+          }
+        },
+        "required": []
+      },
+      "expects_response": false
+    },
+    {
+      "type": "client",
+      "name": "show_amenity",
+      "description": "Shows the shared amenities and, if there is a photo, the one for the amenity you name. Call it in the same response in which you mention the amenity. Some amenities have no photo in the salon: the scene then shows the list.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "enum": [
+              "clubhouse",
+              "pool",
+              "bar",
+              "restaurant",
+              "gym",
+              "pickleball",
+              "padel",
+              "kids",
+              "firepit",
+              "picnic",
+              "gardens",
+              "elevator",
+              "security"
+            ],
+            "description": "Amenity: clubhouse, pool (heated pool), bar (swim-up bar), restaurant (restaurant and bar), gym, pickleball, padel, kids (kids' park), firepit, picnic (picnic area), gardens, elevator (elevators in the towers), security (gated access)."
+          }
+        },
+        "required": []
+      },
+      "expects_response": false
+    },
+    {
+      "type": "client",
+      "name": "show_location",
+      "description": "Shows the location map (El Tezal, Cabo San Lucas) and centers it on a place if you name one. Places are approximate; never give minutes or kilometers to them.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "place": {
+            "type": "string",
+            "enum": [
+              "solara",
+              "school",
+              "costco",
+              "medano",
+              "puerto-paraiso",
+              "marina",
+              "arch"
+            ],
+            "description": "Place to center: solara (Solara del Mar), school (Delmar International School), costco, medano (El Médano Beach), puerto-paraiso (Puerto Paraíso), marina (Cabo San Lucas marina), arch (the Arch)."
+          }
+        },
+        "required": []
+      },
+      "expects_response": false
+    },
+    {
+      "type": "client",
+      "name": "show_contact_form",
+      "description": "Opens the contact sheet so a Ronival Real Estate advisor follows up. Call it ONLY after the client says yes, or right away if they ask to talk to a person; first say in one sentence that they type their details there (no need to dictate them). Returns 'submitted' or 'dismissed'. On 'submitted', use the fixed phrase from your prompt; on 'dismissed' or no answer, don't insist.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "reason": {
+            "type": "string",
+            "enum": [
+              "private-visit",
+              "offer",
+              "call",
+              "other"
+            ],
+            "description": "Reason: private-visit = arrange a showing; offer = discuss an offer; call = talk to an advisor; other = any other follow-up."
+          }
+        },
+        "required": [
+          "reason"
+        ]
+      },
+      "expects_response": true,
+      "response_timeout_secs": 120
+    },
+    {
+      "type": "client",
+      "name": "note_for_advisor",
+      "description": "Notes for the advisor something the client raised that you can't confirm. Call it every time you say an advisor will confirm something; in voice, 'I'll note it' is enough. Once per topic. It doesn't change the screen. Don't wait for a result, don't mention it and don't say the tool name.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "topic": {
+            "type": "string",
+            "enum": [
+              "rental_policy",
+              "hoa_fees",
+              "payment_plans",
+              "other_models",
+              "construction",
+              "offer",
+              "financing",
+              "pets",
+              "parking",
+              "closing_costs",
+              "showing",
+              "other"
+            ],
+            "description": "Topic: rental_policy = whether and how renting is allowed; hoa_fees = the maintenance fee (currency and what it includes); payment_plans = developer payment plans; other_models = other Solara models and their availability; construction = construction status or delivery of other towers or units; offer = an offer or price question; financing; pets = condominium pet rules; parking; closing_costs; showing = arrange a showing; other."
+          }
+        },
+        "required": [
+          "topic"
+        ]
+      },
+      "expects_response": false
+    }
+  ]
+}

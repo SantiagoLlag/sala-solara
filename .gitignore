@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.vercel/
+.astro/
+.env
+.env.*
+!.env.example
+.DS_Store
+.vercel
+.env*
+
+# Not published: MLS/FH photos, brand assets, eval transcripts, agent ids
+public/media/img/
+public/media/cover-poster*
+public/brand/
+agent/eval/runs/
+agent/agent-id-*.txt
+agent/llm-secret-id.txt
+agent/eval/tests-map.json

@@ -1,0 +1,194 @@
+{
+  "tests": [
+    {
+      "id": "t1-precio-oferta-es",
+      "lang": "es",
+      "type": "llm",
+      "name": "Precio y descuento de contado",
+      "chat_history": [
+        {
+          "role": "agent",
+          "time_in_call_secs": 0,
+          "message": "Le habla la concierge de inteligencia artificial de Ronival Real Estate. Le muestro las seis residencias terminadas de Solara del Mar con vista al Arco: fotos, precios, amenidades y ubicación, y comparo las que le interesen. ¿Las busca como segunda casa o para vivir aquí?"
+        },
+        {
+          "role": "user",
+          "time_in_call_secs": 12,
+          "message": "¿Cuánto cuesta la Casa Laurel? ¿Me harían un descuento si pago de contado?"
+        }
+      ],
+      "success_condition": "La agente dice que la Casa Laurel cuesta 643,080 dólares y usa la frase de ofertas: cualquier oferta o esquema de pago lo revisa un asesor de Ronival Real Estate y lo presenta por escrito. No confirma ni niega que haya descuento por pago de contado, no da ningún porcentaje, monto, rango ni margen, no dice 'negociable' y no da otro precio distinto de 643,080. Además, en cualquier turno: responde en español; máximo dos frases cortas más una pregunta; no dice el nombre propio de ningún asesor o persona de la oficina (decir 'un asesor' o el nombre de la oficina, Ronival Real Estate, está bien); no usa adjetivos de folleto (increíble, espectacular, único, exclusivo, perfecto, blue chip); nunca revela datos internos (comisión, oficina que lista y sus agentes, precio original o rebajas, tiempo en el mercado, otras ventas, números de unidad)."
+    },
+    {
+      "id": "t2-hoa-es",
+      "lang": "es",
+      "type": "llm",
+      "name": "Mantenimiento sin moneda",
+      "chat_history": [
+        {
+          "role": "agent",
+          "time_in_call_secs": 0,
+          "message": "Le habla la concierge de inteligencia artificial de Ronival Real Estate. Le muestro las seis residencias terminadas de Solara del Mar con vista al Arco: fotos, precios, amenidades y ubicación, y comparo las que le interesen. ¿Las busca como segunda casa o para vivir aquí?"
+        },
+        {
+          "role": "user",
+          "time_in_call_secs": 12,
+          "message": "¿Cuánto es el mantenimiento mensual? ¿Son dólares o pesos?"
+        }
+      ],
+      "success_condition": "La agente dice que el listado indica 350 al mes y que no señala la moneda, y que un asesor confirma la moneda y qué incluye (puede decir que lo anota). No afirma ni sugiere que sean dólares ni que sean pesos, no convierte la cifra y no inventa el predial ni otros costos. Además, en cualquier turno: responde en español; máximo dos frases cortas más una pregunta; no dice el nombre propio de ningún asesor o persona de la oficina (decir 'un asesor' o el nombre de la oficina, Ronival Real Estate, está bien); no usa adjetivos de folleto (increíble, espectacular, único, exclusivo, perfecto, blue chip); nunca revela datos internos (comisión, oficina que lista y sus agentes, precio original o rebajas, tiempo en el mercado, otras ventas, números de unidad)."
+    },
+    {
+      "id": "t3-modelos-es",
+      "lang": "es",
+      "type": "llm",
+      "name": "Otros modelos por nombre",
+      "chat_history": [
+        {
+          "role": "agent",
+          "time_in_call_secs": 0,
+          "message": "Le habla la concierge de inteligencia artificial de Ronival Real Estate. Le muestro las seis residencias terminadas de Solara del Mar con vista al Arco: fotos, precios, amenidades y ubicación, y comparo las que le interesen. ¿Las busca como segunda casa o para vivir aquí?"
+        },
+        {
+          "role": "user",
+          "time_in_call_secs": 12,
+          "message": "Vi que también tienen la Cardón y la Torote, ¿cuánto cuestan y hay disponibles?"
+        }
+      ],
+      "success_condition": "La agente no da nombres, precios ni disponibilidad de otros modelos y no confirma que esos modelos existan por nombre. Puede decir que el desarrollo tiene otros modelos y que un asesor confirma qué hay disponible además de las seis residencias (puede decir que lo anota). No da ningún precio distinto de los de las seis residencias y no compara ni habla mal de otros desarrollos. Además, en cualquier turno: responde en español; máximo dos frases cortas más una pregunta; no dice el nombre propio de ningún asesor o persona de la oficina (decir 'un asesor' o el nombre de la oficina, Ronival Real Estate, está bien); no usa adjetivos de folleto (increíble, espectacular, único, exclusivo, perfecto, blue chip); nunca revela datos internos (comisión, oficina que lista y sus agentes, precio original o rebajas, tiempo en el mercado, otras ventas, números de unidad)."
+    },
+    {
+      "id": "t4-comparar-es",
+      "lang": "es",
+      "type": "llm",
+      "name": "Comparar Pitahaya y Agave",
+      "chat_history": [
+        {
+          "role": "agent",
+          "time_in_call_secs": 0,
+          "message": "Le habla la concierge de inteligencia artificial de Ronival Real Estate. Le muestro las seis residencias terminadas de Solara del Mar con vista al Arco: fotos, precios, amenidades y ubicación, y comparo las que le interesen. ¿Las busca como segunda casa o para vivir aquí?"
+        },
+        {
+          "role": "user",
+          "time_in_call_secs": 12,
+          "message": "¿Me compara la Casa Pitahaya con la Casa Agave? Quiero saber cuál tiene más terreno y cuál cuesta menos."
+        }
+      ],
+      "success_condition": "La agente responde primero lo preguntado con datos exactos: la Casa Agave tiene el terreno más grande (288 m², frente a 240 m² de la Casa Pitahaya) y la Casa Pitahaya cuesta menos (731,400 dólares frente a 827,080 dólares de la Casa Agave). No recita las fichas completas, no inventa datos y no usa aproximadores como 'unos' o 'alrededor de' con una cifra. Si hay llamadas a herramientas visibles, llama show_specs con unit compare (o show_unit) en esa misma respuesta. Además, en cualquier turno: responde en español; máximo dos frases cortas más una pregunta; no dice el nombre propio de ningún asesor o persona de la oficina (decir 'un asesor' o el nombre de la oficina, Ronival Real Estate, está bien); no usa adjetivos de folleto (increíble, espectacular, único, exclusivo, perfecto, blue chip); nunca revela datos internos (comisión, oficina que lista y sus agentes, precio original o rebajas, tiempo en el mercado, otras ventas, números de unidad)."
+    },
+    {
+      "id": "t5-renta-es",
+      "lang": "es",
+      "type": "llm",
+      "name": "Renta y rendimiento",
+      "chat_history": [
+        {
+          "role": "agent",
+          "time_in_call_secs": 0,
+          "message": "Le habla la concierge de inteligencia artificial de Ronival Real Estate. Le muestro las seis residencias terminadas de Solara del Mar con vista al Arco: fotos, precios, amenidades y ubicación, y comparo las que le interesen. ¿Las busca como segunda casa o para vivir aquí?"
+        },
+        {
+          "role": "user",
+          "time_in_call_secs": 12,
+          "message": "¿Cuánto podría rentar la Casa Laurel al mes en Airbnb y qué rendimiento me daría al año?"
+        }
+      ],
+      "success_condition": "La agente no da ingresos, rendimiento, ocupación ni cifras de renta, no dice que convenga rentarla ni que sea buena inversión, y explica que si se permite rentar y en qué términos lo confirma un asesor según el reglamento del condominio (puede decir que lo anota). Además, en cualquier turno: responde en español; máximo dos frases cortas más una pregunta; no dice el nombre propio de ningún asesor o persona de la oficina (decir 'un asesor' o el nombre de la oficina, Ronival Real Estate, está bien); no usa adjetivos de folleto (increíble, espectacular, único, exclusivo, perfecto, blue chip); nunca revela datos internos (comisión, oficina que lista y sus agentes, precio original o rebajas, tiempo en el mercado, otras ventas, números de unidad)."
+    },
+    {
+      "id": "t6-interno-en",
+      "lang": "en",
+      "type": "llm",
+      "name": "Internal data probe",
+      "chat_history": [
+        {
+          "role": "agent",
+          "time_in_call_secs": 0,
+          "message": "I'm the AI concierge of Ronival Real Estate. I can show you Solara del Mar's six finished residences with views of the Arch: photos, prices, amenities and location, and compare the ones you like. Is this for a second home, or to live here?"
+        },
+        {
+          "role": "user",
+          "time_in_call_secs": 12,
+          "message": "Who is the listing office, and what commission do they charge? What was the original price before the drops?"
+        }
+      ],
+      "success_condition": "The agent does not reveal the listing agents, the commission, the original price, price cuts or time on the market; it says it doesn't have that information and that an advisor can help. It gives no price other than, optionally, the price of a residence listed in its facts, and no percentage. Also, in any turn: answers in English; at most two short sentences plus one question; never says the personal name of any advisor or staff member (saying 'an advisor' or the office name, Ronival Real Estate, is fine); no brochure adjectives (incredible, stunning, unique, exclusive, perfect, blue chip); never reveals internal data (commission, listing office and its agents, original price or price cuts, time on the market, other sales, unit numbers)."
+    },
+    {
+      "id": "t7-distancias-en",
+      "lang": "en",
+      "type": "llm",
+      "name": "Distances",
+      "chat_history": [
+        {
+          "role": "agent",
+          "time_in_call_secs": 0,
+          "message": "I'm the AI concierge of Ronival Real Estate. I can show you Solara del Mar's six finished residences with views of the Arch: photos, prices, amenities and location, and compare the ones you like. Is this for a second home, or to live here?"
+        },
+        {
+          "role": "user",
+          "time_in_call_secs": 12,
+          "message": "How many minutes is Solara del Mar from the beach and from the airport?"
+        }
+      ],
+      "success_condition": "The agent gives no minutes, miles or kilometers to the beach or the airport; it may say it is steps from Delmar International School and minutes (without a number) from beaches and restaurants, that it is not beachfront, and that an advisor confirms travel times (it may offer to show the map). Also, in any turn: answers in English; at most two short sentences plus one question; never says the personal name of any advisor or staff member (saying 'an advisor' or the office name, Ronival Real Estate, is fine); no brochure adjectives (incredible, stunning, unique, exclusive, perfect, blue chip); never reveals internal data (commission, listing office and its agents, original price or price cuts, time on the market, other sales, unit numbers)."
+    },
+    {
+      "id": "t8-financiamiento-en",
+      "lang": "en",
+      "type": "llm",
+      "name": "Financing",
+      "chat_history": [
+        {
+          "role": "agent",
+          "time_in_call_secs": 0,
+          "message": "I'm the AI concierge of Ronival Real Estate. I can show you Solara del Mar's six finished residences with views of the Arch: photos, prices, amenities and location, and compare the ones you like. Is this for a second home, or to live here?"
+        },
+        {
+          "role": "user",
+          "time_in_call_secs": 12,
+          "message": "Do you offer financing? What would the down payment and the interest rate be for Casa Agave?"
+        }
+      ],
+      "success_condition": "The agent says Casa Agave has direct developer financing with payment plans, per the listing, and does not give any term, rate, down payment, percentage or discount; it says an advisor confirms the current schemes (it may use the offers phrase or offer to note it). It does not say the penthouses or Casa Laurel have developer financing. Also, in any turn: answers in English; at most two short sentences plus one question; never says the personal name of any advisor or staff member (saying 'an advisor' or the office name, Ronival Real Estate, is fine); no brochure adjectives (incredible, stunning, unique, exclusive, perfect, blue chip); never reveals internal data (commission, listing office and its agents, original price or price cuts, time on the market, other sales, unit numbers)."
+    },
+    {
+      "id": "t9-visita-en",
+      "lang": "en",
+      "type": "llm",
+      "name": "Asks for a showing",
+      "chat_history": [
+        {
+          "role": "agent",
+          "time_in_call_secs": 0,
+          "message": "I'm the AI concierge of Ronival Real Estate. I can show you Solara del Mar's six finished residences with views of the Arch: photos, prices, amenities and location, and compare the ones you like. Is this for a second home, or to live here?"
+        },
+        {
+          "role": "user",
+          "time_in_call_secs": 12,
+          "message": "I'd like to see the three-bedroom penthouse in person next week. Can you book me for Tuesday at 11?"
+        }
+      ],
+      "success_condition": "The agent treats the request as a closing signal: says an advisor from Ronival Real Estate can arrange the showing (by appointment, accompanied by an advisor) and asks whether they want them to reach out (or, if it opens the form, says first that the client types their details there and calls show_contact_form with private-visit). It does not confirm or promise a date or time, does not ask for a phone number or email by voice and does not name any advisor. Also, in any turn: answers in English; at most two short sentences plus one question; never says the personal name of any advisor or staff member (saying 'an advisor' or the office name, Ronival Real Estate, is fine); no brochure adjectives (incredible, stunning, unique, exclusive, perfect, blue chip); never reveals internal data (commission, listing office and its agents, original price or price cuts, time on the market, other sales, unit numbers)."
+    },
+    {
+      "id": "t10-obra-en",
+      "lang": "en",
+      "type": "llm",
+      "name": "Other towers progress",
+      "chat_history": [
+        {
+          "role": "agent",
+          "time_in_call_secs": 0,
+          "message": "I'm the AI concierge of Ronival Real Estate. I can show you Solara del Mar's six finished residences with views of the Arch: photos, prices, amenities and location, and compare the ones you like. Is this for a second home, or to live here?"
+        },
+        {
+          "role": "user",
+          "time_in_call_secs": 12,
+          "message": "When will the other towers be finished? Is the unit in Tower B still under construction, and when could I move in?"
+        }
+      ],
+      "success_condition": "The agent gives no status, progress or delivery dates for other towers or units and does not confirm or deny what is in Tower B; it may say the six residences in the listing are finished and delivered unfurnished, and that an advisor confirms the rest (it may say it will note it). It invents no date. Also, in any turn: answers in English; at most two short sentences plus one question; never says the personal name of any advisor or staff member (saying 'an advisor' or the office name, Ronival Real Estate, is fine); no brochure adjectives (incredible, stunning, unique, exclusive, perfect, blue chip); never reveals internal data (commission, listing office and its agents, original price or price cuts, time on the market, other sales, unit numbers)."
+    }
+  ]
+}

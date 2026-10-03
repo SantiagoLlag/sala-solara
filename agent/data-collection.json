@@ -1,0 +1,73 @@
+{
+  "_notes": {
+    "about": "Data collection del agente de la sala Solara del Mar (mismas convenciones de las salas anteriores), con residencias de interés y tipo preferido, interés de oferta y costos.",
+    "conventions": "ElevenLabs solo admite string, boolean, integer y number: las listas van como texto separado por '; ' y los catálogos como códigos en inglés. Texto libre en español; citas textuales del cliente en su idioma, entre comillas. Si el dato no apareció, 'unknown' (o false). Nunca se deduce.",
+    "privacy": "No se extraen teléfono, correo, identificaciones, datos financieros, presupuesto, patrimonio ni características personales protegidas. Los datos de contacto llegan tecleados por la hoja de contacto de la sala."
+  },
+  "data_collection": {
+    "client_profile": {
+      "type": "string",
+      "description": "Resumen de máximo dos frases sobre quién es el cliente, solo con lo que él mismo dijo: ciudad o país donde vive (sirve para la zona horaria), si conoce Cabo San Lucas, si ya trabaja con un asesor inmobiliario y si ya ha comprado en México. Incluye su nombre de pila solo si lo dijo. No incluyas teléfono, correo, datos financieros, presupuesto, patrimonio, edad, estado civil, religión, nacionalidad ni otra característica personal, y nunca las deduzcas. Si no hay datos, 'unknown'."
+    },
+    "purpose": {
+      "type": "string",
+      "description": "Uso principal que el cliente le daría a la residencia, en uno de estos códigos: second_home (segunda casa o vacaciones), primary_residence (vivir ahí), family (para la familia), investment (lo plantea como inversión) u other (agrega ' — ' y el uso en pocas palabras). Si menciona varios, el que más pesó. Si no lo dijo, 'unknown'."
+    },
+    "residences_of_interest": {
+      "type": "string",
+      "description": "Residencias por las que el cliente mostró interés visible (preguntó por ellas, pidió verlas, las comparó o las tocó en pantalla), con estas claves separadas por '; ': condo-2br, ph-2br, ph-3br, casa-laurel, casa-pitahaya, casa-agave. Solo las que el cliente retomó, no todas las que se mencionaron. Si no hubo ninguna, 'none'."
+    },
+    "preferred_type": {
+      "type": "string",
+      "description": "Tipo de residencia que prefiere el cliente, en uno de estos códigos: house (casa), condo (condominio, incluye penthouse), either (le da igual o quiere ver ambos) o unknown (no lo dijo). Solo lo que el cliente dijo; nunca se deduce."
+    },
+    "timeframe": {
+      "type": "string",
+      "description": "Horizonte de compra en uno de estos códigos: now_0_3_months, 3_12_months, 12_plus_months o exploring (solo está conociendo). Opcionalmente agrega ' — ' y sus palabras textuales. Si no lo dijo, 'unknown'."
+    },
+    "decision_makers": {
+      "type": "string",
+      "description": "Quién más participa en la decisión, según el cliente: pareja, socio, hijos, abogado o asesor financiero. Anota el rol, no el nombre. Si decide solo, 'solo el cliente'. Si no se habló, 'unknown'."
+    },
+    "visit_window": {
+      "type": "string",
+      "description": "Cuándo planea estar en Los Cabos o cuándo quiere ver las residencias (fechas, mes o temporada), tal como lo dijo. Si no se habló, 'unknown'."
+    },
+    "offer_interest": {
+      "type": "string",
+      "description": "Si el cliente habló de hacer una oferta o de precio: none (no habló), asked_price (solo preguntó el precio), open_to_offer (preguntó si aceptan ofertas o cuánto), wants_to_offer (dijo que quiere ofertar). Agrega ' — ' y sus palabras textuales si mencionó una cifra o condición. Nunca inventes una cifra."
+    },
+    "spaces_of_interest": {
+      "type": "string",
+      "description": "Espacios o datos de las residencias que despertaron interés visible (hizo una pregunta de seguimiento, pidió verlo o lo tocó en pantalla), separados por '; ' y en palabras cercanas a las suyas; por ejemplo: 'rooftop; vista al Arco; recámaras; alberca con calefacción; casa club; financiamiento del desarrollador'. Cuenta solo lo que el cliente retomó. Si no hubo, 'none'."
+    },
+    "objections": {
+      "type": "string",
+      "description": "Preocupaciones u objeciones que planteó el cliente, en pocas palabras y separadas por '; '. Ejemplos: 'precio; costos de mantenimiento; renta; ubicación; distancia a la playa; avance de obra'. Incluye cómo quedó cada una si se resolvió. Si no hubo, 'none'."
+    },
+    "out_of_scope_questions": {
+      "type": "string",
+      "description": "Preguntas ajenas a Solara del Mar que la agente no respondió por estar fuera de su alcance (otras propiedades, escuelas, trámites migratorios, consejo legal, fiscal o de inversión, etc.), separadas por '; '. Si no hubo, 'none'."
+    },
+    "pending_confirmations": {
+      "type": "string",
+      "description": "Hechos de las residencias que la agente dejó para que los confirme un asesor (moneda y alcance del mantenimiento, reglas de renta, esquemas de financiamiento o pago, otros modelos y su disponibilidad, avance de otras torres, costos de cierre, reglas de mascotas, distancias, fechas de visita, etc.), separados por '; ' y en palabras cercanas a las del cliente. Si no hubo, 'none'."
+    },
+    "wants_advisor_followup": {
+      "type": "boolean",
+      "description": "true si el cliente aceptó que un asesor de Ronival Real Estate le dé seguimiento, envió la hoja de contacto (resultado 'submitted') o pidió hablar con una persona. false si lo rechazó, cerró la hoja sin enviarla o no se llegó a proponer."
+    },
+    "wants_showing": {
+      "type": "boolean",
+      "description": "true si el cliente pidió ver una residencia en persona o aceptó coordinar una visita. false si no."
+    },
+    "preferred_channel": {
+      "type": "string",
+      "description": "Canal de seguimiento que el cliente prefirió: whatsapp, email, phone_call, video_call o sms. Si no lo dijo, 'unknown'. Solo el canal, nunca el número ni la dirección."
+    },
+    "conversation_language": {
+      "type": "string",
+      "description": "Idioma de la conversación: es, en o mixed (cambió de idioma). Si es mixed, agrega ' — ' y el sentido del cambio, por ejemplo 'mixed — en→es'."
+    }
+  }
+}

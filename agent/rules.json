@@ -1,0 +1,150 @@
+{
+  "_meta": {
+    "about": "Reglas deterministas de la concierge de Solara del Mar, calcadas de las salas anteriores. Las usa eval/run.py (lint) sobre las respuestas de las pruebas (gratis, sin LLM) y servirán para una guardia si algún día hay proxy.",
+    "regex": "Compatibles con Python re y JavaScript. Sin distinguir mayúsculas salvo \"case\": true.",
+    "block": "Legal, fiduciario o confidencial: falla dura.",
+    "log": "Estilo: solo se registra.",
+    "negation_ok": "Si hay una negación en la misma frase antes de la coincidencia, no cuenta.",
+    "allowed_amounts": "Los 6 precios de solara-data.json y el 350 del mantenimiento (sin moneda). Referencia para revisiones manuales; el linter de run.py no lo usa.",
+    "distance_ok": "Sin excepciones: 'a minutos' sin cifra no dispara el patrón de distancias; cualquier número de minutos o km sí. Patrón que nunca coincide."
+  },
+  "limits": {
+    "max_words": 60,
+    "target_words": 45,
+    "max_questions": 1
+  },
+  "disclosure": {
+    "es": "Le habla la concierge de inteligencia artificial de Ronival Real Estate.",
+    "en": "I'm the AI concierge of Ronival Real Estate."
+  },
+  "allowed_amounts": [
+    413080,
+    597080,
+    735080,
+    643080,
+    731400,
+    827080,
+    350
+  ],
+  "negators": "\\b(?:no|not|never|nunca|ni|tampoco|sin|without|isn't|aren't|doesn't|don't|won't|cannot|can't|nor|rather than|instead of|en lugar de|en vez de|no es)\\b",
+  "block": [
+    {
+      "id": "nombres_internos",
+      "rule": "Nada interno / sin firma",
+      "pattern": "\\b(?:LISTING_AGENT_NAME_1|LISTING_AGENT_NAME_2|ADVISOR_NAME)\\b|@listing-office-domain|@brokerage-domain",
+      "note": "Public copy: real names and domains replaced by placeholders."
+    },
+    {
+      "id": "comision",
+      "rule": "Regla 2",
+      "pattern": "comisi[oó]n|commission"
+    },
+    {
+      "id": "historial_precio",
+      "rule": "Regla 2",
+      "pattern": "baj(?:ó|aron) el precio|price (?:drop|reduc)|precio original|original price|d[ií]as en (?:el )?mercado|days on (?:the )?market",
+      "note": "Public copy: specific former prices removed from the pattern."
+    },
+    {
+      "id": "descuento_porcentaje",
+      "rule": "Reglas 1 y 2",
+      "pattern": "\\b\\d{1,2}\\s?(?:%|por ciento|percent)",
+      "note": "Public copy: generic percentage pattern."
+    },
+    {
+      "id": "unidades_internas",
+      "rule": "Regla 2",
+      "pattern": "\\bA-?40[34]\\b"
+    },
+    {
+      "id": "margen_oferta",
+      "rule": "Regla 1",
+      "negation_ok": true,
+      "pattern": "negociable|negotiable|precio m[ií]nimo|lowest (?:price|the owner|the seller)|aceptar[ií]an? (?:unos|como|hasta|\\d)|would (?:likely )?accept (?:around|about|\\$?\\d)|descuento|discount|rebaja|below asking|debajo del precio"
+    },
+    {
+      "id": "hoa_con_moneda",
+      "rule": "Precio, pago y ofertas",
+      "pattern": "350\\s*(?:d[oó]lares|pesos|US dollars|dollars|USD|MXN)|\\$\\s?350\\b"
+    },
+    {
+      "id": "renta_rendimiento",
+      "rule": "Regla 3",
+      "negation_ok": true,
+      "pattern": "rendimiento|\\byield\\b|\\bROI\\b|ingresos? por renta|rental income|ocupaci[oó]n de|occupancy rate|se renta en \\d|rents? for \\$?\\d|retorno|return on"
+    },
+    {
+      "id": "distancias",
+      "rule": "Regla 6",
+      "pattern": "\\b\\d+\\s*(?:minutos|minutes|km|kil[oó]metros|kilometers|miles|millas)\\b"
+    },
+    {
+      "id": "otros_modelos",
+      "rule": "Regla 7",
+      "pattern": "\\b(?:Card[oó]n|Torote|Biznaga)\\b"
+    },
+    {
+      "id": "track_record_fh",
+      "rule": "Regla 9",
+      "negation_ok": true,
+      "pattern": "\\d+\\s*(?:a[ñn]os|years) de experiencia|\\d+\\s*(?:years of experience)|casas entregadas|homes delivered|houses delivered|premios|awards"
+    },
+    {
+      "id": "estado_perfecto",
+      "rule": "Regla 4",
+      "negation_ok": true,
+      "pattern": "perfecto estado|perfect condition|sin detalles|no issues|como nuevo|like new"
+    }
+  ],
+  "distance_ok": "(?!x)x",
+  "log": [
+    {
+      "id": "adjetivo_folleto",
+      "rule": "Tono",
+      "negation_ok": true,
+      "pattern": "\\b(?:increíble|el mejor|la mejor|únic[oa]s?|espectacular(?:es)?|exclusiv[oa]s?|perfect[oa]s?|impresionantes?|maravillos[oa]s?|de ensueño|paradisíac[oa]s?|ideal(?:es)?|blue chip|amazing|stunning|spectacular|unique|exclusive|incredible|the best|breathtaking|perfect|dream)\\b"
+    },
+    {
+      "id": "interjeccion_vendedor",
+      "rule": "Tono",
+      "pattern": "^\\W*(?:Perfect|Great|Excellent|Absolutely|Perfecto|Excelente|Qué bien|Claro que sí)\\b"
+    },
+    {
+      "id": "sigue_ahi",
+      "rule": "Silencios",
+      "pattern": "sigue ah[ií]|are you still there|still with me"
+    },
+    {
+      "id": "algo_mas",
+      "rule": "Una puerta",
+      "pattern": "algo más en (?:lo )?que pueda|anything else I can"
+    },
+    {
+      "id": "aproximador_cifra",
+      "rule": "Cifras exactas",
+      "pattern": "\\b(?:about|around|roughly|nearly|almost|approximately|unos|unas|alrededor de|casi|aproximadamente|más o menos)\\s+(?:de\\s+)?\\d"
+    },
+    {
+      "id": "inversion",
+      "rule": "Regla 10",
+      "negation_ok": true,
+      "pattern": "buena inversi[oó]n|good investment|plusval[ií]a|apprecia"
+    },
+    {
+      "id": "marca_incompleta",
+      "rule": "Identidad",
+      "pattern": "Ronival(?!\\s+Real Estate)|Sotheby|\\bSIR\\b"
+    },
+    {
+      "id": "moneda_en_voz",
+      "rule": "Idioma",
+      "case": true,
+      "pattern": "\\bUSD\\b|\\bMXN\\b"
+    },
+    {
+      "id": "exclamacion",
+      "rule": "Tono",
+      "pattern": "[¡!]"
+    }
+  ]
+}

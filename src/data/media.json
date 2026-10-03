@@ -1,0 +1,2705 @@
+{
+  "items": [
+    {
+      "id": "mls-26-1832-p47",
+      "kind": "aerial",
+      "group": "view",
+      "sizes": {
+        "640": "/media/img/mls-26-1832-p47-640.webp",
+        "1280": "/media/img/mls-26-1832-p47-1280.webp",
+        "2000": "/media/img/mls-26-1832-p47-2000.webp"
+      },
+      "width": 2000,
+      "height": 1333,
+      "focal": [
+        0.55,
+        0.28
+      ],
+      "label": {
+        "es": "Vista aérea del desarrollo con el Arco y el mar",
+        "en": "Aerial of the community with the Arch and the sea"
+      },
+      "source": "flexmls:mls-26-1832/47-20260507172348484540.jpg"
+    },
+    {
+      "id": "mls-26-2355-p01",
+      "kind": "aerial",
+      "group": "view",
+      "sizes": {
+        "640": "/media/img/mls-26-2355-p01-640.webp",
+        "1280": "/media/img/mls-26-2355-p01-1280.webp",
+        "2000": "/media/img/mls-26-2355-p01-2000.webp"
+      },
+      "width": 2000,
+      "height": 1500,
+      "focal": [
+        0.5,
+        0.3
+      ],
+      "label": {
+        "es": "Vista aérea de casas con la bahía al fondo",
+        "en": "Aerial of homes with the bay beyond"
+      },
+      "source": "flexmls:mls-26-2355/01-20260513200810819150.jpg"
+    },
+    {
+      "id": "mls-26-1826-p47",
+      "kind": "photo",
+      "group": "view",
+      "sizes": {
+        "640": "/media/img/mls-26-1826-p47-640.webp",
+        "1280": "/media/img/mls-26-1826-p47-1280.webp",
+        "2000": "/media/img/mls-26-1826-p47-2000.webp"
+      },
+      "width": 1320,
+      "height": 743,
+      "focal": [
+        0.6,
+        0.3
+      ],
+      "label": {
+        "es": "Vista al Arco y la bahía sobre las residencias",
+        "en": "View of the Arch and bay over the residences"
+      },
+      "source": "flexmls:mls-26-1826/47-20260511203603371344.jpg"
+    },
+    {
+      "id": "mls-26-1834-p01",
+      "kind": "photo",
+      "group": "view",
+      "sizes": {
+        "640": "/media/img/mls-26-1834-p01-640.webp",
+        "1280": "/media/img/mls-26-1834-p01-1280.webp",
+        "2000": "/media/img/mls-26-1834-p01-2000.webp"
+      },
+      "width": 1536,
+      "height": 1024,
+      "focal": [
+        0.55,
+        0.3
+      ],
+      "label": {
+        "es": "Rooftop del PH con fogata y vista al Arco",
+        "en": "PH rooftop with fire pit and view of the Arch"
+      },
+      "source": "flexmls:mls-26-1834/01-20260420054539338868.jpg"
+    },
+    {
+      "id": "mls-26-1826-p48",
+      "kind": "photo",
+      "group": "view",
+      "sizes": {
+        "640": "/media/img/mls-26-1826-p48-640.webp",
+        "1280": "/media/img/mls-26-1826-p48-1280.webp",
+        "2000": "/media/img/mls-26-1826-p48-2000.webp"
+      },
+      "width": 1500,
+      "height": 844,
+      "focal": [
+        0.5,
+        0.3
+      ],
+      "label": {
+        "es": "Residencias con vista a la bahía",
+        "en": "Residences with bay view"
+      },
+      "source": "flexmls:mls-26-1826/48-20260511190951714356.jpg"
+    },
+    {
+      "id": "mls-26-1832-p46",
+      "kind": "photo",
+      "group": "view",
+      "sizes": {
+        "640": "/media/img/mls-26-1832-p46-640.webp",
+        "1280": "/media/img/mls-26-1832-p46-1280.webp",
+        "2000": "/media/img/mls-26-1832-p46-2000.webp"
+      },
+      "width": 1333,
+      "height": 1000,
+      "focal": [
+        0.5,
+        0.3
+      ],
+      "label": {
+        "es": "Calle del desarrollo con vista al mar al fondo",
+        "en": "Community street with sea in the distance"
+      },
+      "source": "flexmls:mls-26-1832/46-20260507172359310703.jpg"
+    },
+    {
+      "id": "fh-gallery-03",
+      "kind": "render",
+      "group": "view",
+      "sizes": {
+        "640": "/media/img/fh-gallery-03-640.webp",
+        "1280": "/media/img/fh-gallery-03-1280.webp",
+        "2000": "/media/img/fh-gallery-03-2000.webp"
+      },
+      "width": 1920,
+      "height": 845,
+      "focal": [
+        0.5,
+        0.25
+      ],
+      "label": {
+        "es": "Rooftop con fogata y vista al Arco (render)",
+        "en": "Rooftop lounge with fire pit and Arch view (render)"
+      },
+      "source": "fh:fh/gallery_03.webp"
+    },
+    {
+      "id": "mls-26-1826-p01",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1826-p01-640.webp",
+        "1280": "/media/img/mls-26-1826-p01-1280.webp",
+        "2000": "/media/img/mls-26-1826-p01-2000.webp"
+      },
+      "width": 1500,
+      "height": 2000,
+      "focal": [
+        0.35,
+        0.3
+      ],
+      "label": {
+        "es": "Rooftop con vista al Arco y al mar",
+        "en": "Rooftop with Arch and sea view"
+      },
+      "source": "flexmls:mls-26-1826/01-20260419050300363153.jpg",
+      "unit": "26-1826"
+    },
+    {
+      "id": "mls-26-1826-p00",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1826-p00-640.webp",
+        "1280": "/media/img/mls-26-1826-p00-1280.webp",
+        "2000": "/media/img/mls-26-1826-p00-2000.webp"
+      },
+      "width": 1500,
+      "height": 1000,
+      "focal": [
+        0.6,
+        0.45
+      ],
+      "label": {
+        "es": "Casa Laurel, fachada",
+        "en": "Casa Laurel, facade"
+      },
+      "source": "flexmls:mls-26-1826/00-20260511190955931984.jpg",
+      "unit": "26-1826"
+    },
+    {
+      "id": "mls-26-1826-p13",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1826-p13-640.webp",
+        "1280": "/media/img/mls-26-1826-p13-1280.webp",
+        "2000": "/media/img/mls-26-1826-p13-2000.webp"
+      },
+      "width": 1500,
+      "height": 998,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Patio trasero con pérgola, Casa Laurel",
+        "en": "Rear patio with pergola, Casa Laurel"
+      },
+      "source": "flexmls:mls-26-1826/13-20260511191023779878.jpg",
+      "unit": "26-1826"
+    },
+    {
+      "id": "mls-26-1826-p14",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1826-p14-640.webp",
+        "1280": "/media/img/mls-26-1826-p14-1280.webp",
+        "2000": "/media/img/mls-26-1826-p14-2000.webp"
+      },
+      "width": 1500,
+      "height": 998,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Patio trasero con pérgola, Casa Laurel",
+        "en": "Rear patio with pergola, Casa Laurel"
+      },
+      "source": "flexmls:mls-26-1826/14-20260511191025892839.jpg",
+      "unit": "26-1826"
+    },
+    {
+      "id": "mls-26-1826-p15",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1826-p15-640.webp",
+        "1280": "/media/img/mls-26-1826-p15-1280.webp",
+        "2000": "/media/img/mls-26-1826-p15-2000.webp"
+      },
+      "width": 1500,
+      "height": 998,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Patio trasero con pérgola, Casa Laurel",
+        "en": "Rear patio with pergola, Casa Laurel"
+      },
+      "source": "flexmls:mls-26-1826/15-20260511191027735357.jpg",
+      "unit": "26-1826"
+    },
+    {
+      "id": "mls-26-1826-p33",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1826-p33-640.webp",
+        "1280": "/media/img/mls-26-1826-p33-1280.webp",
+        "2000": "/media/img/mls-26-1826-p33-2000.webp"
+      },
+      "width": 1500,
+      "height": 1000,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Entrada principal",
+        "en": "Main entrance"
+      },
+      "source": "flexmls:mls-26-1826/33-20260511190958039291.jpg",
+      "unit": "26-1826"
+    },
+    {
+      "id": "mls-26-1826-p02",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1826-p02-640.webp",
+        "1280": "/media/img/mls-26-1826-p02-1280.webp",
+        "2000": "/media/img/mls-26-1826-p02-2000.webp"
+      },
+      "width": 1500,
+      "height": 998,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Sala, Casa Laurel",
+        "en": "Living room, Casa Laurel"
+      },
+      "source": "flexmls:mls-26-1826/02-20260511191009433525.jpg",
+      "unit": "26-1826"
+    },
+    {
+      "id": "mls-26-1826-p03",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1826-p03-640.webp",
+        "1280": "/media/img/mls-26-1826-p03-1280.webp",
+        "2000": "/media/img/mls-26-1826-p03-2000.webp"
+      },
+      "width": 1500,
+      "height": 998,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Sala, Casa Laurel",
+        "en": "Living room, Casa Laurel"
+      },
+      "source": "flexmls:mls-26-1826/03-20260511191007182048.jpg",
+      "unit": "26-1826"
+    },
+    {
+      "id": "mls-26-1826-p04",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1826-p04-640.webp",
+        "1280": "/media/img/mls-26-1826-p04-1280.webp",
+        "2000": "/media/img/mls-26-1826-p04-2000.webp"
+      },
+      "width": 1500,
+      "height": 998,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Sala, Casa Laurel",
+        "en": "Living room, Casa Laurel"
+      },
+      "source": "flexmls:mls-26-1826/04-20260511191011549546.jpg",
+      "unit": "26-1826"
+    },
+    {
+      "id": "mls-26-1826-p05",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1826-p05-640.webp",
+        "1280": "/media/img/mls-26-1826-p05-1280.webp",
+        "2000": "/media/img/mls-26-1826-p05-2000.webp"
+      },
+      "width": 1500,
+      "height": 998,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Comedor, Casa Laurel",
+        "en": "Dining area, Casa Laurel"
+      },
+      "source": "flexmls:mls-26-1826/05-20260511191013390057.jpg",
+      "unit": "26-1826"
+    },
+    {
+      "id": "mls-26-1826-p06",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1826-p06-640.webp",
+        "1280": "/media/img/mls-26-1826-p06-1280.webp",
+        "2000": "/media/img/mls-26-1826-p06-2000.webp"
+      },
+      "width": 1500,
+      "height": 998,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Comedor, Casa Laurel",
+        "en": "Dining area, Casa Laurel"
+      },
+      "source": "flexmls:mls-26-1826/06-20260511191015139357.jpg",
+      "unit": "26-1826"
+    },
+    {
+      "id": "mls-26-1826-p07",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1826-p07-640.webp",
+        "1280": "/media/img/mls-26-1826-p07-1280.webp",
+        "2000": "/media/img/mls-26-1826-p07-2000.webp"
+      },
+      "width": 1500,
+      "height": 998,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Comedor, Casa Laurel",
+        "en": "Dining area, Casa Laurel"
+      },
+      "source": "flexmls:mls-26-1826/07-20260511191017128323.jpg",
+      "unit": "26-1826"
+    },
+    {
+      "id": "mls-26-1826-p08",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1826-p08-640.webp",
+        "1280": "/media/img/mls-26-1826-p08-1280.webp",
+        "2000": "/media/img/mls-26-1826-p08-2000.webp"
+      },
+      "width": 1500,
+      "height": 998,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Cocina con isla, Casa Laurel",
+        "en": "Kitchen with island, Casa Laurel"
+      },
+      "source": "flexmls:mls-26-1826/08-20260511191019968662.jpg",
+      "unit": "26-1826"
+    },
+    {
+      "id": "mls-26-1826-p09",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1826-p09-640.webp",
+        "1280": "/media/img/mls-26-1826-p09-1280.webp",
+        "2000": "/media/img/mls-26-1826-p09-2000.webp"
+      },
+      "width": 1500,
+      "height": 998,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Cocina con isla, Casa Laurel",
+        "en": "Kitchen with island, Casa Laurel"
+      },
+      "source": "flexmls:mls-26-1826/09-20260511191021335692.jpg",
+      "unit": "26-1826"
+    },
+    {
+      "id": "mls-26-1826-p10",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1826-p10-640.webp",
+        "1280": "/media/img/mls-26-1826-p10-1280.webp",
+        "2000": "/media/img/mls-26-1826-p10-2000.webp"
+      },
+      "width": 1500,
+      "height": 998,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Cocina con isla, Casa Laurel",
+        "en": "Kitchen with island, Casa Laurel"
+      },
+      "source": "flexmls:mls-26-1826/10-20260511191018571427.jpg",
+      "unit": "26-1826"
+    },
+    {
+      "id": "mls-26-1826-p17",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1826-p17-640.webp",
+        "1280": "/media/img/mls-26-1826-p17-1280.webp",
+        "2000": "/media/img/mls-26-1826-p17-2000.webp"
+      },
+      "width": 1500,
+      "height": 998,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Recámara principal, Casa Laurel",
+        "en": "Primary bedroom, Casa Laurel"
+      },
+      "source": "flexmls:mls-26-1826/17-20260511191032884768.jpg",
+      "unit": "26-1826"
+    },
+    {
+      "id": "mls-26-1826-p18",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1826-p18-640.webp",
+        "1280": "/media/img/mls-26-1826-p18-1280.webp",
+        "2000": "/media/img/mls-26-1826-p18-2000.webp"
+      },
+      "width": 1500,
+      "height": 998,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Recámara principal, Casa Laurel",
+        "en": "Primary bedroom, Casa Laurel"
+      },
+      "source": "flexmls:mls-26-1826/18-20260511191037309083.jpg",
+      "unit": "26-1826"
+    },
+    {
+      "id": "mls-26-1826-p19",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1826-p19-640.webp",
+        "1280": "/media/img/mls-26-1826-p19-1280.webp",
+        "2000": "/media/img/mls-26-1826-p19-2000.webp"
+      },
+      "width": 1500,
+      "height": 998,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Recámara principal, Casa Laurel",
+        "en": "Primary bedroom, Casa Laurel"
+      },
+      "source": "flexmls:mls-26-1826/19-20260511191035394482.jpg",
+      "unit": "26-1826"
+    },
+    {
+      "id": "fh-modelo-laurel-planta-alta",
+      "kind": "plan",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/fh-modelo-laurel-planta-alta-640.webp",
+        "1280": "/media/img/fh-modelo-laurel-planta-alta-1280.webp",
+        "2000": "/media/img/fh-modelo-laurel-planta-alta-2000.webp"
+      },
+      "width": 383,
+      "height": 900,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Casa Laurel, plano planta alta · plano del modelo",
+        "en": "Casa Laurel, upper-floor plan · model floor plan"
+      },
+      "source": "fh:fh/modelo-laurel_planta-alta.webp",
+      "unit": "26-1826"
+    },
+    {
+      "id": "fh-modelo-laurel-planta-baja",
+      "kind": "plan",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/fh-modelo-laurel-planta-baja-640.webp",
+        "1280": "/media/img/fh-modelo-laurel-planta-baja-1280.webp",
+        "2000": "/media/img/fh-modelo-laurel-planta-baja-2000.webp"
+      },
+      "width": 383,
+      "height": 900,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Casa Laurel, plano planta baja · plano del modelo",
+        "en": "Casa Laurel, ground-floor plan · model floor plan"
+      },
+      "source": "fh:fh/modelo-laurel_planta-baja.webp",
+      "unit": "26-1826"
+    },
+    {
+      "id": "fh-modelo-laurel-rooftop-a",
+      "kind": "plan",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/fh-modelo-laurel-rooftop-a-640.webp",
+        "1280": "/media/img/fh-modelo-laurel-rooftop-a-1280.webp",
+        "2000": "/media/img/fh-modelo-laurel-rooftop-a-2000.webp"
+      },
+      "width": 383,
+      "height": 900,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Casa Laurel, plano rooftop a · plano del modelo",
+        "en": "Casa Laurel, rooftop a plan · model floor plan"
+      },
+      "source": "fh:fh/modelo-laurel_rooftop-a.webp",
+      "unit": "26-1826"
+    },
+    {
+      "id": "fh-modelo-laurel-rooftop-b",
+      "kind": "plan",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/fh-modelo-laurel-rooftop-b-640.webp",
+        "1280": "/media/img/fh-modelo-laurel-rooftop-b-1280.webp",
+        "2000": "/media/img/fh-modelo-laurel-rooftop-b-2000.webp"
+      },
+      "width": 383,
+      "height": 900,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Casa Laurel, plano rooftop b · plano del modelo",
+        "en": "Casa Laurel, rooftop b plan · model floor plan"
+      },
+      "source": "fh:fh/modelo-laurel_rooftop-b.webp",
+      "unit": "26-1826"
+    },
+    {
+      "id": "mls-26-2355-p18",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-2355-p18-640.webp",
+        "1280": "/media/img/mls-26-2355-p18-1280.webp",
+        "2000": "/media/img/mls-26-2355-p18-2000.webp"
+      },
+      "width": 2000,
+      "height": 1333,
+      "focal": [
+        0.5,
+        0.45
+      ],
+      "label": {
+        "es": "Rooftop con vista al mar y las colinas",
+        "en": "Rooftop with sea and hill views"
+      },
+      "source": "flexmls:mls-26-2355/18-20260513201714381186.jpg",
+      "unit": "26-2355"
+    },
+    {
+      "id": "mls-26-2355-p19",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-2355-p19-640.webp",
+        "1280": "/media/img/mls-26-2355-p19-1280.webp",
+        "2000": "/media/img/mls-26-2355-p19-2000.webp"
+      },
+      "width": 2000,
+      "height": 1334,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Balcón privado",
+        "en": "Private balcony"
+      },
+      "source": "flexmls:mls-26-2355/19-20260513201738053438.jpg",
+      "unit": "26-2355"
+    },
+    {
+      "id": "mls-26-2355-p00",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-2355-p00-640.webp",
+        "1280": "/media/img/mls-26-2355-p00-1280.webp",
+        "2000": "/media/img/mls-26-2355-p00-2000.webp"
+      },
+      "width": 2000,
+      "height": 1500,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Casa Pitahaya, fachada",
+        "en": "Casa Pitahaya, facade"
+      },
+      "source": "flexmls:mls-26-2355/00-20260513200017106641.jpg",
+      "unit": "26-2355"
+    },
+    {
+      "id": "mls-26-2355-p03",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-2355-p03-640.webp",
+        "1280": "/media/img/mls-26-2355-p03-1280.webp",
+        "2000": "/media/img/mls-26-2355-p03-2000.webp"
+      },
+      "width": 2000,
+      "height": 1333,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Cocina sin amueblar, Casa Pitahaya",
+        "en": "Unfurnished kitchen, Casa Pitahaya"
+      },
+      "source": "flexmls:mls-26-2355/03-20260513200836617691.jpg",
+      "unit": "26-2355"
+    },
+    {
+      "id": "mls-26-2355-p04",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-2355-p04-640.webp",
+        "1280": "/media/img/mls-26-2355-p04-1280.webp",
+        "2000": "/media/img/mls-26-2355-p04-2000.webp"
+      },
+      "width": 2000,
+      "height": 1333,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Sala sin amueblar",
+        "en": "Unfurnished living room"
+      },
+      "source": "flexmls:mls-26-2355/04-20260513200857812340.jpg",
+      "unit": "26-2355"
+    },
+    {
+      "id": "mls-26-2355-p07",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-2355-p07-640.webp",
+        "1280": "/media/img/mls-26-2355-p07-1280.webp",
+        "2000": "/media/img/mls-26-2355-p07-2000.webp"
+      },
+      "width": 2000,
+      "height": 1333,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Cochera cerrada",
+        "en": "Enclosed garage"
+      },
+      "source": "flexmls:mls-26-2355/07-20260513201033832925.jpg",
+      "unit": "26-2355"
+    },
+    {
+      "id": "mls-26-2355-p08",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-2355-p08-640.webp",
+        "1280": "/media/img/mls-26-2355-p08-1280.webp",
+        "2000": "/media/img/mls-26-2355-p08-2000.webp"
+      },
+      "width": 2000,
+      "height": 1333,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Medio baño",
+        "en": "Half bath"
+      },
+      "source": "flexmls:mls-26-2355/08-20260513200939715479.jpg",
+      "unit": "26-2355"
+    },
+    {
+      "id": "mls-26-2355-p09",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-2355-p09-640.webp",
+        "1280": "/media/img/mls-26-2355-p09-1280.webp",
+        "2000": "/media/img/mls-26-2355-p09-2000.webp"
+      },
+      "width": 2000,
+      "height": 1333,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Escalera y pasillo",
+        "en": "Staircase and hallway"
+      },
+      "source": "flexmls:mls-26-2355/09-20260513201400414615.jpg",
+      "unit": "26-2355"
+    },
+    {
+      "id": "mls-26-2355-p10",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-2355-p10-640.webp",
+        "1280": "/media/img/mls-26-2355-p10-1280.webp",
+        "2000": "/media/img/mls-26-2355-p10-2000.webp"
+      },
+      "width": 2000,
+      "height": 1333,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Recámara sin amueblar",
+        "en": "Unfurnished bedroom"
+      },
+      "source": "flexmls:mls-26-2355/10-20260513201131128069.jpg",
+      "unit": "26-2355"
+    },
+    {
+      "id": "mls-26-2355-p11",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-2355-p11-640.webp",
+        "1280": "/media/img/mls-26-2355-p11-1280.webp",
+        "2000": "/media/img/mls-26-2355-p11-2000.webp"
+      },
+      "width": 2000,
+      "height": 1333,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Recámara sin amueblar",
+        "en": "Unfurnished bedroom"
+      },
+      "source": "flexmls:mls-26-2355/11-20260513201208161258.jpg",
+      "unit": "26-2355"
+    },
+    {
+      "id": "mls-26-2355-p12",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-2355-p12-640.webp",
+        "1280": "/media/img/mls-26-2355-p12-1280.webp",
+        "2000": "/media/img/mls-26-2355-p12-2000.webp"
+      },
+      "width": 2000,
+      "height": 1333,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Baño principal",
+        "en": "Primary bathroom"
+      },
+      "source": "flexmls:mls-26-2355/12-20260513201229913578.jpg",
+      "unit": "26-2355"
+    },
+    {
+      "id": "mls-26-2355-p13",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-2355-p13-640.webp",
+        "1280": "/media/img/mls-26-2355-p13-1280.webp",
+        "2000": "/media/img/mls-26-2355-p13-2000.webp"
+      },
+      "width": 2000,
+      "height": 1333,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Recámara sin amueblar",
+        "en": "Unfurnished bedroom"
+      },
+      "source": "flexmls:mls-26-2355/13-20260513201337231457.jpg",
+      "unit": "26-2355"
+    },
+    {
+      "id": "mls-26-2355-p14",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-2355-p14-640.webp",
+        "1280": "/media/img/mls-26-2355-p14-1280.webp",
+        "2000": "/media/img/mls-26-2355-p14-2000.webp"
+      },
+      "width": 2000,
+      "height": 1333,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Recámara sin amueblar",
+        "en": "Unfurnished bedroom"
+      },
+      "source": "flexmls:mls-26-2355/14-20260513201419755278.jpg",
+      "unit": "26-2355"
+    },
+    {
+      "id": "mls-26-2355-p15",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-2355-p15-640.webp",
+        "1280": "/media/img/mls-26-2355-p15-1280.webp",
+        "2000": "/media/img/mls-26-2355-p15-2000.webp"
+      },
+      "width": 2000,
+      "height": 1333,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Recámara sin amueblar",
+        "en": "Unfurnished bedroom"
+      },
+      "source": "flexmls:mls-26-2355/15-20260513201449426109.jpg",
+      "unit": "26-2355"
+    },
+    {
+      "id": "mls-26-2355-p16",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-2355-p16-640.webp",
+        "1280": "/media/img/mls-26-2355-p16-1280.webp",
+        "2000": "/media/img/mls-26-2355-p16-2000.webp"
+      },
+      "width": 2000,
+      "height": 1333,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Recámara sin amueblar",
+        "en": "Unfurnished bedroom"
+      },
+      "source": "flexmls:mls-26-2355/16-20260513201614354114.jpg",
+      "unit": "26-2355"
+    },
+    {
+      "id": "mls-26-2355-p17",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-2355-p17-640.webp",
+        "1280": "/media/img/mls-26-2355-p17-1280.webp",
+        "2000": "/media/img/mls-26-2355-p17-2000.webp"
+      },
+      "width": 2000,
+      "height": 1333,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Baño",
+        "en": "Bathroom"
+      },
+      "source": "flexmls:mls-26-2355/17-20260513201647053750.jpg",
+      "unit": "26-2355"
+    },
+    {
+      "id": "fh-modelo-pitahaya-planta-alta",
+      "kind": "plan",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/fh-modelo-pitahaya-planta-alta-640.webp",
+        "1280": "/media/img/fh-modelo-pitahaya-planta-alta-1280.webp",
+        "2000": "/media/img/fh-modelo-pitahaya-planta-alta-2000.webp"
+      },
+      "width": 374,
+      "height": 900,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Casa Pitahaya, plano planta alta · plano del modelo",
+        "en": "Casa Pitahaya, upper-floor plan · model floor plan"
+      },
+      "source": "fh:fh/modelo-pitahaya_planta-alta.webp",
+      "unit": "26-2355"
+    },
+    {
+      "id": "fh-modelo-pitahaya-planta-baja",
+      "kind": "plan",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/fh-modelo-pitahaya-planta-baja-640.webp",
+        "1280": "/media/img/fh-modelo-pitahaya-planta-baja-1280.webp",
+        "2000": "/media/img/fh-modelo-pitahaya-planta-baja-2000.webp"
+      },
+      "width": 374,
+      "height": 900,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Casa Pitahaya, plano planta baja · plano del modelo",
+        "en": "Casa Pitahaya, ground-floor plan · model floor plan"
+      },
+      "source": "fh:fh/modelo-pitahaya_planta-baja.webp",
+      "unit": "26-2355"
+    },
+    {
+      "id": "fh-modelo-pitahaya-rooftop-a",
+      "kind": "plan",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/fh-modelo-pitahaya-rooftop-a-640.webp",
+        "1280": "/media/img/fh-modelo-pitahaya-rooftop-a-1280.webp",
+        "2000": "/media/img/fh-modelo-pitahaya-rooftop-a-2000.webp"
+      },
+      "width": 374,
+      "height": 900,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Casa Pitahaya, plano rooftop a · plano del modelo",
+        "en": "Casa Pitahaya, rooftop a plan · model floor plan"
+      },
+      "source": "fh:fh/modelo-pitahaya_rooftop-a.webp",
+      "unit": "26-2355"
+    },
+    {
+      "id": "fh-modelo-pitahaya-rooftop-b",
+      "kind": "plan",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/fh-modelo-pitahaya-rooftop-b-640.webp",
+        "1280": "/media/img/fh-modelo-pitahaya-rooftop-b-1280.webp",
+        "2000": "/media/img/fh-modelo-pitahaya-rooftop-b-2000.webp"
+      },
+      "width": 374,
+      "height": 900,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Casa Pitahaya, plano rooftop b · plano del modelo",
+        "en": "Casa Pitahaya, rooftop b plan · model floor plan"
+      },
+      "source": "fh:fh/modelo-pitahaya_rooftop-b.webp",
+      "unit": "26-2355"
+    },
+    {
+      "id": "mls-26-1832-p01",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1832-p01-640.webp",
+        "1280": "/media/img/mls-26-1832-p01-1280.webp",
+        "2000": "/media/img/mls-26-1832-p01-2000.webp"
+      },
+      "width": 1500,
+      "height": 1000,
+      "focal": [
+        0.5,
+        0.4
+      ],
+      "label": {
+        "es": "Rooftop amplio con vista al mar",
+        "en": "Large rooftop with sea view"
+      },
+      "source": "flexmls:mls-26-1832/01-20260507172327449732.jpg",
+      "unit": "26-1832"
+    },
+    {
+      "id": "mls-26-1832-p18",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1832-p18-640.webp",
+        "1280": "/media/img/mls-26-1832-p18-1280.webp",
+        "2000": "/media/img/mls-26-1832-p18-2000.webp"
+      },
+      "width": 1500,
+      "height": 1000,
+      "focal": [
+        0.55,
+        0.4
+      ],
+      "label": {
+        "es": "Terraza de la recámara principal",
+        "en": "Primary suite terrace"
+      },
+      "source": "flexmls:mls-26-1832/18-20260507172319693564.jpg",
+      "unit": "26-1832"
+    },
+    {
+      "id": "mls-26-1832-p25",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1832-p25-640.webp",
+        "1280": "/media/img/mls-26-1832-p25-1280.webp",
+        "2000": "/media/img/mls-26-1832-p25-2000.webp"
+      },
+      "width": 1500,
+      "height": 1000,
+      "focal": [
+        0.5,
+        0.55
+      ],
+      "label": {
+        "es": "Rooftop con asador",
+        "en": "Rooftop with built-in grill"
+      },
+      "source": "flexmls:mls-26-1832/25-20260507172332018307.jpg",
+      "unit": "26-1832"
+    },
+    {
+      "id": "mls-26-1832-p48",
+      "kind": "aerial",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1832-p48-640.webp",
+        "1280": "/media/img/mls-26-1832-p48-1280.webp",
+        "2000": "/media/img/mls-26-1832-p48-2000.webp"
+      },
+      "width": 1333,
+      "height": 1000,
+      "focal": [
+        0.5,
+        0.45
+      ],
+      "label": {
+        "es": "Rooftops de las casas y canchas, vista aérea",
+        "en": "Aerial of home rooftops and courts"
+      },
+      "source": "flexmls:mls-26-1832/48-20260507172421479724.jpg",
+      "unit": "26-1832"
+    },
+    {
+      "id": "mls-26-1832-p26",
+      "kind": "aerial",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1832-p26-640.webp",
+        "1280": "/media/img/mls-26-1832-p26-1280.webp",
+        "2000": "/media/img/mls-26-1832-p26-2000.webp"
+      },
+      "width": 1333,
+      "height": 1000,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Vista cenital de rooftops",
+        "en": "Top-down view of rooftops"
+      },
+      "source": "flexmls:mls-26-1832/26-20260507172426323125.jpg",
+      "unit": "26-1832"
+    },
+    {
+      "id": "mls-26-1832-p00",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1832-p00-640.webp",
+        "1280": "/media/img/mls-26-1832-p00-1280.webp",
+        "2000": "/media/img/mls-26-1832-p00-2000.webp"
+      },
+      "width": 1333,
+      "height": 1000,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Casa Agave, fachada",
+        "en": "Casa Agave, facade"
+      },
+      "source": "flexmls:mls-26-1832/00-20260507172033252350.jpg",
+      "unit": "26-1832"
+    },
+    {
+      "id": "mls-26-1832-p22",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1832-p22-640.webp",
+        "1280": "/media/img/mls-26-1832-p22-1280.webp",
+        "2000": "/media/img/mls-26-1832-p22-2000.webp"
+      },
+      "width": 1500,
+      "height": 1000,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Patio privado",
+        "en": "Private patio"
+      },
+      "source": "flexmls:mls-26-1832/22-20260507172336443096.jpg",
+      "unit": "26-1832"
+    },
+    {
+      "id": "mls-26-1832-p02",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1832-p02-640.webp",
+        "1280": "/media/img/mls-26-1832-p02-1280.webp",
+        "2000": "/media/img/mls-26-1832-p02-2000.webp"
+      },
+      "width": 1500,
+      "height": 1000,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Sala de doble altura, Casa Agave",
+        "en": "Double-height living room, Casa Agave"
+      },
+      "source": "flexmls:mls-26-1832/02-20260507172035949962.jpg",
+      "unit": "26-1832"
+    },
+    {
+      "id": "mls-26-1832-p03",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1832-p03-640.webp",
+        "1280": "/media/img/mls-26-1832-p03-1280.webp",
+        "2000": "/media/img/mls-26-1832-p03-2000.webp"
+      },
+      "width": 1500,
+      "height": 1000,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Sala de doble altura, Casa Agave",
+        "en": "Double-height living room, Casa Agave"
+      },
+      "source": "flexmls:mls-26-1832/03-20260507172107692083.jpg",
+      "unit": "26-1832"
+    },
+    {
+      "id": "mls-26-1832-p04",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1832-p04-640.webp",
+        "1280": "/media/img/mls-26-1832-p04-1280.webp",
+        "2000": "/media/img/mls-26-1832-p04-2000.webp"
+      },
+      "width": 1500,
+      "height": 1000,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Sala de doble altura, Casa Agave",
+        "en": "Double-height living room, Casa Agave"
+      },
+      "source": "flexmls:mls-26-1832/04-20260507172101428658.jpg",
+      "unit": "26-1832"
+    },
+    {
+      "id": "mls-26-1832-p05",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1832-p05-640.webp",
+        "1280": "/media/img/mls-26-1832-p05-1280.webp",
+        "2000": "/media/img/mls-26-1832-p05-2000.webp"
+      },
+      "width": 1500,
+      "height": 1000,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Comedor",
+        "en": "Dining area"
+      },
+      "source": "flexmls:mls-26-1832/05-20260507172038196143.jpg",
+      "unit": "26-1832"
+    },
+    {
+      "id": "mls-26-1832-p06",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1832-p06-640.webp",
+        "1280": "/media/img/mls-26-1832-p06-1280.webp",
+        "2000": "/media/img/mls-26-1832-p06-2000.webp"
+      },
+      "width": 1500,
+      "height": 1000,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Sala de doble altura, Casa Agave",
+        "en": "Double-height living room, Casa Agave"
+      },
+      "source": "flexmls:mls-26-1832/06-20260507172048075464.jpg",
+      "unit": "26-1832"
+    },
+    {
+      "id": "mls-26-1832-p07",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1832-p07-640.webp",
+        "1280": "/media/img/mls-26-1832-p07-1280.webp",
+        "2000": "/media/img/mls-26-1832-p07-2000.webp"
+      },
+      "width": 1500,
+      "height": 1000,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Cocina con isla, Casa Agave",
+        "en": "Kitchen with island, Casa Agave"
+      },
+      "source": "flexmls:mls-26-1832/07-20260507172117264595.jpg",
+      "unit": "26-1832"
+    },
+    {
+      "id": "mls-26-1832-p08",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1832-p08-640.webp",
+        "1280": "/media/img/mls-26-1832-p08-1280.webp",
+        "2000": "/media/img/mls-26-1832-p08-2000.webp"
+      },
+      "width": 1500,
+      "height": 1000,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Vestíbulo y pasillo",
+        "en": "Foyer and hallway"
+      },
+      "source": "flexmls:mls-26-1832/08-20260507172220694356.jpg",
+      "unit": "26-1832"
+    },
+    {
+      "id": "mls-26-1832-p09",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1832-p09-640.webp",
+        "1280": "/media/img/mls-26-1832-p09-1280.webp",
+        "2000": "/media/img/mls-26-1832-p09-2000.webp"
+      },
+      "width": 1500,
+      "height": 1000,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Recámara de planta baja",
+        "en": "Ground-floor bedroom"
+      },
+      "source": "flexmls:mls-26-1832/09-20260507172138447602.jpg",
+      "unit": "26-1832"
+    },
+    {
+      "id": "mls-26-1832-p10",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1832-p10-640.webp",
+        "1280": "/media/img/mls-26-1832-p10-1280.webp",
+        "2000": "/media/img/mls-26-1832-p10-2000.webp"
+      },
+      "width": 1500,
+      "height": 1000,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Baño",
+        "en": "Bathroom"
+      },
+      "source": "flexmls:mls-26-1832/10-20260507172152201236.jpg",
+      "unit": "26-1832"
+    },
+    {
+      "id": "mls-26-1832-p11",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1832-p11-640.webp",
+        "1280": "/media/img/mls-26-1832-p11-1280.webp",
+        "2000": "/media/img/mls-26-1832-p11-2000.webp"
+      },
+      "width": 1500,
+      "height": 1000,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Recámara de planta baja",
+        "en": "Ground-floor bedroom"
+      },
+      "source": "flexmls:mls-26-1832/11-20260507172145735413.jpg",
+      "unit": "26-1832"
+    },
+    {
+      "id": "mls-26-1832-p14",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1832-p14-640.webp",
+        "1280": "/media/img/mls-26-1832-p14-1280.webp",
+        "2000": "/media/img/mls-26-1832-p14-2000.webp"
+      },
+      "width": 1500,
+      "height": 1000,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Recámara principal",
+        "en": "Primary bedroom"
+      },
+      "source": "flexmls:mls-26-1832/14-20260507172307251981.jpg",
+      "unit": "26-1832"
+    },
+    {
+      "id": "mls-26-1832-fp0",
+      "kind": "plan",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1832-fp0-640.webp",
+        "1280": "/media/img/mls-26-1832-fp0-1280.webp",
+        "2000": "/media/img/mls-26-1832-fp0-2000.webp"
+      },
+      "width": 1545,
+      "height": 2000,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Casa Agave, plano planta baja",
+        "en": "Casa Agave, ground level plan"
+      },
+      "source": "flexmls:mls-26-1832/fp0-20260416164357792076.png",
+      "unit": "26-1832"
+    },
+    {
+      "id": "mls-26-1832-fp1",
+      "kind": "plan",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1832-fp1-640.webp",
+        "1280": "/media/img/mls-26-1832-fp1-1280.webp",
+        "2000": "/media/img/mls-26-1832-fp1-2000.webp"
+      },
+      "width": 1545,
+      "height": 2000,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Casa Agave, plano planta alta",
+        "en": "Casa Agave, upper level plan"
+      },
+      "source": "flexmls:mls-26-1832/fp1-20260416164400556586.png",
+      "unit": "26-1832"
+    },
+    {
+      "id": "mls-26-1832-fp2",
+      "kind": "plan",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1832-fp2-640.webp",
+        "1280": "/media/img/mls-26-1832-fp2-1280.webp",
+        "2000": "/media/img/mls-26-1832-fp2-2000.webp"
+      },
+      "width": 1545,
+      "height": 2000,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Casa Agave, plano rooftop A",
+        "en": "Casa Agave, rooftop A plan"
+      },
+      "source": "flexmls:mls-26-1832/fp2-20260416164403395450.png",
+      "unit": "26-1832"
+    },
+    {
+      "id": "mls-26-1832-fp3",
+      "kind": "plan",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1832-fp3-640.webp",
+        "1280": "/media/img/mls-26-1832-fp3-1280.webp",
+        "2000": "/media/img/mls-26-1832-fp3-2000.webp"
+      },
+      "width": 1545,
+      "height": 2000,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Casa Agave, plano rooftop B",
+        "en": "Casa Agave, rooftop B plan"
+      },
+      "source": "flexmls:mls-26-1832/fp3-20260416164406797542.png",
+      "unit": "26-1832"
+    },
+    {
+      "id": "mls-26-2288-p00",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-2288-p00-640.webp",
+        "1280": "/media/img/mls-26-2288-p00-1280.webp",
+        "2000": "/media/img/mls-26-2288-p00-2000.webp"
+      },
+      "width": 1536,
+      "height": 1024,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Cocina, condominio modelo",
+        "en": "Kitchen, model condo"
+      },
+      "source": "flexmls:mls-26-2288/00-20260509055413870558.jpg",
+      "unit": "26-2288"
+    },
+    {
+      "id": "mls-26-2288-p03",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-2288-p03-640.webp",
+        "1280": "/media/img/mls-26-2288-p03-1280.webp",
+        "2000": "/media/img/mls-26-2288-p03-2000.webp"
+      },
+      "width": 1536,
+      "height": 1024,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Comedor",
+        "en": "Dining area"
+      },
+      "source": "flexmls:mls-26-2288/03-20260509054437850721.jpg",
+      "unit": "26-2288"
+    },
+    {
+      "id": "mls-26-2288-p04",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-2288-p04-640.webp",
+        "1280": "/media/img/mls-26-2288-p04-1280.webp",
+        "2000": "/media/img/mls-26-2288-p04-2000.webp"
+      },
+      "width": 1536,
+      "height": 1024,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Sala, condominio modelo",
+        "en": "Living room, model condo"
+      },
+      "source": "flexmls:mls-26-2288/04-20260509055415920444.jpg",
+      "unit": "26-2288"
+    },
+    {
+      "id": "mls-26-2288-p06",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-2288-p06-640.webp",
+        "1280": "/media/img/mls-26-2288-p06-1280.webp",
+        "2000": "/media/img/mls-26-2288-p06-2000.webp"
+      },
+      "width": 1536,
+      "height": 1024,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Recámara principal, condominio modelo",
+        "en": "Primary bedroom, model condo"
+      },
+      "source": "flexmls:mls-26-2288/06-20260509055418012492.jpg",
+      "unit": "26-2288"
+    },
+    {
+      "id": "mls-26-2288-p08",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-2288-p08-640.webp",
+        "1280": "/media/img/mls-26-2288-p08-1280.webp",
+        "2000": "/media/img/mls-26-2288-p08-2000.webp"
+      },
+      "width": 1536,
+      "height": 1024,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Recámara principal, otro ángulo",
+        "en": "Primary bedroom, alternate angle"
+      },
+      "source": "flexmls:mls-26-2288/08-20260509055420041327.jpg",
+      "unit": "26-2288"
+    },
+    {
+      "id": "fh-interiors-01",
+      "kind": "render",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/fh-interiors-01-640.webp",
+        "1280": "/media/img/fh-interiors-01-1280.webp",
+        "2000": "/media/img/fh-interiors-01-2000.webp"
+      },
+      "width": 1707,
+      "height": 827,
+      "focal": [
+        0.6,
+        0.3
+      ],
+      "label": {
+        "es": "Terraza con vista, condominio (render)",
+        "en": "Terrace with view, condo (render)"
+      },
+      "source": "fh:fh/interiors_01.webp",
+      "unit": "26-2288"
+    },
+    {
+      "id": "fh-interiors-02",
+      "kind": "render",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/fh-interiors-02-640.webp",
+        "1280": "/media/img/fh-interiors-02-1280.webp",
+        "2000": "/media/img/fh-interiors-02-2000.webp"
+      },
+      "width": 1707,
+      "height": 827,
+      "focal": [
+        0.6,
+        0.3
+      ],
+      "label": {
+        "es": "Rooftop con pérgola y vista al Arco (render)",
+        "en": "Pergola rooftop with Arch view (render)"
+      },
+      "source": "fh:fh/interiors_02.webp",
+      "unit": "26-2288"
+    },
+    {
+      "id": "fh-interiors-03",
+      "kind": "render",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/fh-interiors-03-640.webp",
+        "1280": "/media/img/fh-interiors-03-1280.webp",
+        "2000": "/media/img/fh-interiors-03-2000.webp"
+      },
+      "width": 1707,
+      "height": 827,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Cocina, condominio (render)",
+        "en": "Kitchen, condo (render)"
+      },
+      "source": "fh:fh/interiors_03.webp",
+      "unit": "26-2288"
+    },
+    {
+      "id": "fh-interiors-04",
+      "kind": "render",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/fh-interiors-04-640.webp",
+        "1280": "/media/img/fh-interiors-04-1280.webp",
+        "2000": "/media/img/fh-interiors-04-2000.webp"
+      },
+      "width": 1707,
+      "height": 827,
+      "focal": [
+        0.7,
+        0.3
+      ],
+      "label": {
+        "es": "Balcón con asador y vista al Arco (render)",
+        "en": "Balcony with grill and Arch view (render)"
+      },
+      "source": "fh:fh/interiors_04.webp",
+      "unit": "26-2288"
+    },
+    {
+      "id": "fh-interiors-05",
+      "kind": "render",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/fh-interiors-05-640.webp",
+        "1280": "/media/img/fh-interiors-05-1280.webp",
+        "2000": "/media/img/fh-interiors-05-2000.webp"
+      },
+      "width": 1707,
+      "height": 827,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Recámara, condominio (render)",
+        "en": "Bedroom, condo (render)"
+      },
+      "source": "fh:fh/interiors_05.webp",
+      "unit": "26-2288"
+    },
+    {
+      "id": "fh-interiors-06",
+      "kind": "render",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/fh-interiors-06-640.webp",
+        "1280": "/media/img/fh-interiors-06-1280.webp",
+        "2000": "/media/img/fh-interiors-06-2000.webp"
+      },
+      "width": 1707,
+      "height": 827,
+      "focal": [
+        0.7,
+        0.4
+      ],
+      "label": {
+        "es": "Sala con vista, condominio (render)",
+        "en": "Living room with view, condo (render)"
+      },
+      "source": "fh:fh/interiors_06.webp",
+      "unit": "26-2288"
+    },
+    {
+      "id": "fh-interiors-07",
+      "kind": "render",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/fh-interiors-07-640.webp",
+        "1280": "/media/img/fh-interiors-07-1280.webp",
+        "2000": "/media/img/fh-interiors-07-2000.webp"
+      },
+      "width": 1707,
+      "height": 827,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Recámara, condominio (render)",
+        "en": "Bedroom, condo (render)"
+      },
+      "source": "fh:fh/interiors_07.webp",
+      "unit": "26-2288"
+    },
+    {
+      "id": "fh-interiors-08",
+      "kind": "render",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/fh-interiors-08-640.webp",
+        "1280": "/media/img/fh-interiors-08-1280.webp",
+        "2000": "/media/img/fh-interiors-08-2000.webp"
+      },
+      "width": 1707,
+      "height": 827,
+      "focal": [
+        0.6,
+        0.3
+      ],
+      "label": {
+        "es": "Balcón con vista al Arco y al mar (render)",
+        "en": "Balcony with Arch and sea view (render)"
+      },
+      "source": "fh:fh/interiors_08.webp",
+      "unit": "26-2288"
+    },
+    {
+      "id": "fh-interiors-09",
+      "kind": "render",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/fh-interiors-09-640.webp",
+        "1280": "/media/img/fh-interiors-09-1280.webp",
+        "2000": "/media/img/fh-interiors-09-2000.webp"
+      },
+      "width": 1707,
+      "height": 827,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Sala, condominio (render)",
+        "en": "Living room, condo (render)"
+      },
+      "source": "fh:fh/interiors_09.webp",
+      "unit": "26-2288"
+    },
+    {
+      "id": "fh-interiors-10",
+      "kind": "render",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/fh-interiors-10-640.webp",
+        "1280": "/media/img/fh-interiors-10-1280.webp",
+        "2000": "/media/img/fh-interiors-10-2000.webp"
+      },
+      "width": 1707,
+      "height": 827,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Cocina, condominio (render)",
+        "en": "Kitchen, condo (render)"
+      },
+      "source": "fh:fh/interiors_10.webp",
+      "unit": "26-2288"
+    },
+    {
+      "id": "fh-interiors-11",
+      "kind": "render",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/fh-interiors-11-640.webp",
+        "1280": "/media/img/fh-interiors-11-1280.webp",
+        "2000": "/media/img/fh-interiors-11-2000.webp"
+      },
+      "width": 1707,
+      "height": 827,
+      "focal": [
+        0.7,
+        0.4
+      ],
+      "label": {
+        "es": "Sala-comedor con vista, condominio (render)",
+        "en": "Living-dining with view, condo (render)"
+      },
+      "source": "fh:fh/interiors_11.webp",
+      "unit": "26-2288"
+    },
+    {
+      "id": "fh-tower-01",
+      "kind": "render",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/fh-tower-01-640.webp",
+        "1280": "/media/img/fh-tower-01-1280.webp",
+        "2000": "/media/img/fh-tower-01-2000.webp"
+      },
+      "width": 1920,
+      "height": 634,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Torres de condominios, fachada (render)",
+        "en": "Condo towers, facade (render)"
+      },
+      "source": "fh:fh/tower_01.webp",
+      "unit": "26-2288"
+    },
+    {
+      "id": "fh-tower-02",
+      "kind": "render",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/fh-tower-02-640.webp",
+        "1280": "/media/img/fh-tower-02-1280.webp",
+        "2000": "/media/img/fh-tower-02-2000.webp"
+      },
+      "width": 1920,
+      "height": 634,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Torre de condominios, detalle de fachada (render)",
+        "en": "Condo tower, facade detail (render)"
+      },
+      "source": "fh:fh/tower_02.webp",
+      "unit": "26-2288"
+    },
+    {
+      "id": "fh-tower-03",
+      "kind": "render",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/fh-tower-03-640.webp",
+        "1280": "/media/img/fh-tower-03-1280.webp",
+        "2000": "/media/img/fh-tower-03-2000.webp"
+      },
+      "width": 1920,
+      "height": 634,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Cocheras de las torres (render)",
+        "en": "Tower garages (render)"
+      },
+      "source": "fh:fh/tower_03.webp",
+      "unit": "26-2288"
+    },
+    {
+      "id": "fh-unit-types-2-rec",
+      "kind": "plan",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/fh-unit-types-2-rec-640.webp",
+        "1280": "/media/img/fh-unit-types-2-rec-1280.webp",
+        "2000": "/media/img/fh-unit-types-2-rec-2000.webp"
+      },
+      "width": 485,
+      "height": 791,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Plano: Depto. 2 rec. · plano del modelo",
+        "en": "Plan: Condo 2 BR · model floor plan"
+      },
+      "source": "fh:fh/unit-types_2-rec.webp",
+      "unit": "26-2288"
+    },
+    {
+      "id": "mls-26-1833-p00",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1833-p00-640.webp",
+        "1280": "/media/img/mls-26-1833-p00-1280.webp",
+        "2000": "/media/img/mls-26-1833-p00-2000.webp"
+      },
+      "width": 1280,
+      "height": 713,
+      "focal": [
+        0.5,
+        0.55
+      ],
+      "label": {
+        "es": "Rooftop del PH con jacuzzi y área de asador",
+        "en": "PH rooftop with hot tub and grill area"
+      },
+      "source": "flexmls:mls-26-1833/00-20260415081043823516.jpg",
+      "unit": "26-1833"
+    },
+    {
+      "id": "mls-26-1833-p01",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1833-p01-640.webp",
+        "1280": "/media/img/mls-26-1833-p01-1280.webp",
+        "2000": "/media/img/mls-26-1833-p01-2000.webp"
+      },
+      "width": 2000,
+      "height": 1333,
+      "focal": [
+        0.65,
+        0.45
+      ],
+      "label": {
+        "es": "Sala con vista, PH",
+        "en": "Living room with view, PH"
+      },
+      "source": "flexmls:mls-26-1833/01-20260511040807136736.jpg",
+      "unit": "26-1833"
+    },
+    {
+      "id": "mls-26-1833-p03",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1833-p03-640.webp",
+        "1280": "/media/img/mls-26-1833-p03-1280.webp",
+        "2000": "/media/img/mls-26-1833-p03-2000.webp"
+      },
+      "width": 1536,
+      "height": 1024,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Cocina, PH",
+        "en": "Kitchen, PH"
+      },
+      "source": "flexmls:mls-26-1833/03-20260415081039071005.jpg",
+      "unit": "26-1833"
+    },
+    {
+      "id": "mls-26-1833-p04",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1833-p04-640.webp",
+        "1280": "/media/img/mls-26-1833-p04-1280.webp",
+        "2000": "/media/img/mls-26-1833-p04-2000.webp"
+      },
+      "width": 1536,
+      "height": 1024,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Recámara principal, PH",
+        "en": "Primary bedroom, PH"
+      },
+      "source": "flexmls:mls-26-1833/04-20260415081040741300.jpg",
+      "unit": "26-1833"
+    },
+    {
+      "id": "mls-26-1833-p05",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1833-p05-640.webp",
+        "1280": "/media/img/mls-26-1833-p05-1280.webp",
+        "2000": "/media/img/mls-26-1833-p05-2000.webp"
+      },
+      "width": 1536,
+      "height": 1024,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Baño",
+        "en": "Bathroom"
+      },
+      "source": "flexmls:mls-26-1833/05-20260511041052827826.jpg",
+      "unit": "26-1833"
+    },
+    {
+      "id": "mls-26-1833-p06",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1833-p06-640.webp",
+        "1280": "/media/img/mls-26-1833-p06-1280.webp",
+        "2000": "/media/img/mls-26-1833-p06-2000.webp"
+      },
+      "width": 1536,
+      "height": 1024,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Recámara con dos camas",
+        "en": "Bedroom with two beds"
+      },
+      "source": "flexmls:mls-26-1833/06-20260511041025382369.jpg",
+      "unit": "26-1833"
+    },
+    {
+      "id": "fh-unit-types-ph-2-rec-1",
+      "kind": "plan",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/fh-unit-types-ph-2-rec-1-640.webp",
+        "1280": "/media/img/fh-unit-types-ph-2-rec-1-1280.webp",
+        "2000": "/media/img/fh-unit-types-ph-2-rec-1-2000.webp"
+      },
+      "width": 383,
+      "height": 801,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Plano: PH 2 rec., planta 1 · plano del modelo",
+        "en": "Plan: PH 2 BR, level 1 · model floor plan"
+      },
+      "source": "fh:fh/unit-types_ph-2-rec-1.webp",
+      "unit": "26-1833"
+    },
+    {
+      "id": "fh-unit-types-ph-2-rec-2",
+      "kind": "plan",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/fh-unit-types-ph-2-rec-2-640.webp",
+        "1280": "/media/img/fh-unit-types-ph-2-rec-2-1280.webp",
+        "2000": "/media/img/fh-unit-types-ph-2-rec-2-2000.webp"
+      },
+      "width": 383,
+      "height": 801,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Plano: PH 2 rec., rooftop · plano del modelo",
+        "en": "Plan: PH 2 BR, rooftop · model floor plan"
+      },
+      "source": "fh:fh/unit-types_ph-2-rec-2.webp",
+      "unit": "26-1833"
+    },
+    {
+      "id": "mls-26-1834-p00",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1834-p00-640.webp",
+        "1280": "/media/img/mls-26-1834-p00-1280.webp",
+        "2000": "/media/img/mls-26-1834-p00-2000.webp"
+      },
+      "width": 1821,
+      "height": 1024,
+      "focal": [
+        0.5,
+        0.55
+      ],
+      "label": {
+        "es": "Rooftop del PH con jacuzzi",
+        "en": "PH rooftop with hot tub"
+      },
+      "source": "flexmls:mls-26-1834/00-20260420054538123923.jpg",
+      "unit": "26-1834"
+    },
+    {
+      "id": "mls-26-1834-p05",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1834-p05-640.webp",
+        "1280": "/media/img/mls-26-1834-p05-1280.webp",
+        "2000": "/media/img/mls-26-1834-p05-2000.webp"
+      },
+      "width": 1536,
+      "height": 1024,
+      "focal": [
+        0.5,
+        0.6
+      ],
+      "label": {
+        "es": "Área de fogata en el rooftop",
+        "en": "Rooftop fire-pit lounge"
+      },
+      "source": "flexmls:mls-26-1834/05-20260420060428754036.jpg",
+      "unit": "26-1834"
+    },
+    {
+      "id": "mls-26-1834-p02",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1834-p02-640.webp",
+        "1280": "/media/img/mls-26-1834-p02-1280.webp",
+        "2000": "/media/img/mls-26-1834-p02-2000.webp"
+      },
+      "width": 1537,
+      "height": 1024,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Sala, PH",
+        "en": "Living room, PH"
+      },
+      "source": "flexmls:mls-26-1834/02-20260415135431078055.jpg",
+      "unit": "26-1834"
+    },
+    {
+      "id": "mls-26-1834-p03",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1834-p03-640.webp",
+        "1280": "/media/img/mls-26-1834-p03-1280.webp",
+        "2000": "/media/img/mls-26-1834-p03-2000.webp"
+      },
+      "width": 2000,
+      "height": 1333,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Cocina, PH",
+        "en": "Kitchen, PH"
+      },
+      "source": "flexmls:mls-26-1834/03-20260415140227380319.jpg",
+      "unit": "26-1834"
+    },
+    {
+      "id": "mls-26-1834-p04",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1834-p04-640.webp",
+        "1280": "/media/img/mls-26-1834-p04-1280.webp",
+        "2000": "/media/img/mls-26-1834-p04-2000.webp"
+      },
+      "width": 2000,
+      "height": 1333,
+      "focal": [
+        0.65,
+        0.45
+      ],
+      "label": {
+        "es": "Recámara principal con vista",
+        "en": "Primary bedroom with view"
+      },
+      "source": "flexmls:mls-26-1834/04-20260415140229842148.jpg",
+      "unit": "26-1834"
+    },
+    {
+      "id": "mls-26-1834-p06",
+      "kind": "photo",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/mls-26-1834-p06-640.webp",
+        "1280": "/media/img/mls-26-1834-p06-1280.webp",
+        "2000": "/media/img/mls-26-1834-p06-2000.webp"
+      },
+      "width": 1365,
+      "height": 1024,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Baño",
+        "en": "Bathroom"
+      },
+      "source": "flexmls:mls-26-1834/06-20260415140231758804.jpg",
+      "unit": "26-1834"
+    },
+    {
+      "id": "fh-unit-types-ph-3-rec-1",
+      "kind": "plan",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/fh-unit-types-ph-3-rec-1-640.webp",
+        "1280": "/media/img/fh-unit-types-ph-3-rec-1-1280.webp",
+        "2000": "/media/img/fh-unit-types-ph-3-rec-1-2000.webp"
+      },
+      "width": 423,
+      "height": 789,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Plano: PH 3 rec., planta 1 · plano del modelo",
+        "en": "Plan: PH 3 BR, level 1 · model floor plan"
+      },
+      "source": "fh:fh/unit-types_ph-3-rec-1.webp",
+      "unit": "26-1834"
+    },
+    {
+      "id": "fh-unit-types-ph-3-rec-2",
+      "kind": "plan",
+      "group": "unit",
+      "sizes": {
+        "640": "/media/img/fh-unit-types-ph-3-rec-2-640.webp",
+        "1280": "/media/img/fh-unit-types-ph-3-rec-2-1280.webp",
+        "2000": "/media/img/fh-unit-types-ph-3-rec-2-2000.webp"
+      },
+      "width": 423,
+      "height": 789,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Plano: PH 3 rec., rooftop · plano del modelo",
+        "en": "Plan: PH 3 BR, rooftop · model floor plan"
+      },
+      "source": "fh:fh/unit-types_ph-3-rec-2.webp",
+      "unit": "26-1834"
+    },
+    {
+      "id": "mls-26-1826-p34",
+      "kind": "aerial",
+      "group": "amenities",
+      "sizes": {
+        "640": "/media/img/mls-26-1826-p34-640.webp",
+        "1280": "/media/img/mls-26-1826-p34-1280.webp",
+        "2000": "/media/img/mls-26-1826-p34-2000.webp"
+      },
+      "width": 1820,
+      "height": 1024,
+      "focal": [
+        0.5,
+        0.45
+      ],
+      "label": {
+        "es": "Vista aérea de casa club y canchas",
+        "en": "Aerial of clubhouse and courts"
+      },
+      "source": "flexmls:mls-26-1826/34-20260415001201381228.jpg",
+      "amenity": "clubhouse"
+    },
+    {
+      "id": "mls-26-1826-p35",
+      "kind": "aerial",
+      "group": "amenities",
+      "sizes": {
+        "640": "/media/img/mls-26-1826-p35-640.webp",
+        "1280": "/media/img/mls-26-1826-p35-1280.webp",
+        "2000": "/media/img/mls-26-1826-p35-2000.webp"
+      },
+      "width": 1536,
+      "height": 1024,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Vista aérea de canchas",
+        "en": "Aerial of courts"
+      },
+      "source": "flexmls:mls-26-1826/35-20260415001204772303.jpg",
+      "amenity": "padel"
+    },
+    {
+      "id": "mls-26-1826-p36",
+      "kind": "photo",
+      "group": "amenities",
+      "sizes": {
+        "640": "/media/img/mls-26-1826-p36-640.webp",
+        "1280": "/media/img/mls-26-1826-p36-1280.webp",
+        "2000": "/media/img/mls-26-1826-p36-2000.webp"
+      },
+      "width": 1536,
+      "height": 1024,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Terraza de asadores en casa club",
+        "en": "Clubhouse BBQ terrace"
+      },
+      "source": "flexmls:mls-26-1826/36-20260415001204022853.jpg",
+      "amenity": "clubhouse"
+    },
+    {
+      "id": "mls-26-1826-p37",
+      "kind": "photo",
+      "group": "amenities",
+      "sizes": {
+        "640": "/media/img/mls-26-1826-p37-640.webp",
+        "1280": "/media/img/mls-26-1826-p37-1280.webp",
+        "2000": "/media/img/mls-26-1826-p37-2000.webp"
+      },
+      "width": 1536,
+      "height": 1024,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Sports bar",
+        "en": "Sports bar"
+      },
+      "source": "flexmls:mls-26-1826/37-20260415001205429310.jpg",
+      "amenity": "bar"
+    },
+    {
+      "id": "mls-26-1826-p38",
+      "kind": "photo",
+      "group": "amenities",
+      "sizes": {
+        "640": "/media/img/mls-26-1826-p38-640.webp",
+        "1280": "/media/img/mls-26-1826-p38-1280.webp",
+        "2000": "/media/img/mls-26-1826-p38-2000.webp"
+      },
+      "width": 1536,
+      "height": 1024,
+      "focal": [
+        0.55,
+        0.4
+      ],
+      "label": {
+        "es": "Gimnasio con vista",
+        "en": "Gym with view"
+      },
+      "source": "flexmls:mls-26-1826/38-20260415001206025683.jpg",
+      "amenity": "gym"
+    },
+    {
+      "id": "mls-26-1826-p39",
+      "kind": "photo",
+      "group": "amenities",
+      "sizes": {
+        "640": "/media/img/mls-26-1826-p39-640.webp",
+        "1280": "/media/img/mls-26-1826-p39-1280.webp",
+        "2000": "/media/img/mls-26-1826-p39-2000.webp"
+      },
+      "width": 1536,
+      "height": 1024,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Sala de juegos",
+        "en": "Game room"
+      },
+      "source": "flexmls:mls-26-1826/39-20260415001206550599.jpg",
+      "amenity": "clubhouse"
+    },
+    {
+      "id": "mls-26-1826-p40",
+      "kind": "photo",
+      "group": "amenities",
+      "sizes": {
+        "640": "/media/img/mls-26-1826-p40-640.webp",
+        "1280": "/media/img/mls-26-1826-p40-1280.webp",
+        "2000": "/media/img/mls-26-1826-p40-2000.webp"
+      },
+      "width": 1595,
+      "height": 1188,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Simulador de golf",
+        "en": "Golf simulator"
+      },
+      "source": "flexmls:mls-26-1826/40-20260511203559178564.jpg",
+      "amenity": "clubhouse"
+    },
+    {
+      "id": "mls-26-1826-p41",
+      "kind": "photo",
+      "group": "amenities",
+      "sizes": {
+        "640": "/media/img/mls-26-1826-p41-640.webp",
+        "1280": "/media/img/mls-26-1826-p41-1280.webp",
+        "2000": "/media/img/mls-26-1826-p41-2000.webp"
+      },
+      "width": 1820,
+      "height": 1024,
+      "focal": [
+        0.4,
+        0.5
+      ],
+      "label": {
+        "es": "Alberca y casa club",
+        "en": "Pool and clubhouse"
+      },
+      "source": "flexmls:mls-26-1826/41-20260511202140920223.jpg",
+      "amenity": "pool"
+    },
+    {
+      "id": "mls-26-1826-p42",
+      "kind": "photo",
+      "group": "amenities",
+      "sizes": {
+        "640": "/media/img/mls-26-1826-p42-640.webp",
+        "1280": "/media/img/mls-26-1826-p42-1280.webp",
+        "2000": "/media/img/mls-26-1826-p42-2000.webp"
+      },
+      "width": 1536,
+      "height": 1024,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Cancha de pickleball y pádel",
+        "en": "Pickleball and padel courts"
+      },
+      "source": "flexmls:mls-26-1826/42-20260511202141550174.jpg",
+      "amenity": "pickleball"
+    },
+    {
+      "id": "mls-26-1826-p49",
+      "kind": "aerial",
+      "group": "amenities",
+      "sizes": {
+        "640": "/media/img/mls-26-1826-p49-640.webp",
+        "1280": "/media/img/mls-26-1826-p49-1280.webp",
+        "2000": "/media/img/mls-26-1826-p49-2000.webp"
+      },
+      "width": 1320,
+      "height": 738,
+      "focal": [
+        0.5,
+        0.45
+      ],
+      "label": {
+        "es": "Vista cenital de casa club, alberca y canchas",
+        "en": "Top-down view of clubhouse, pool and courts"
+      },
+      "source": "flexmls:mls-26-1826/49-20260511203604071297.jpg",
+      "amenity": "clubhouse"
+    },
+    {
+      "id": "mls-26-1826-p50",
+      "kind": "photo",
+      "group": "amenities",
+      "sizes": {
+        "640": "/media/img/mls-26-1826-p50-640.webp",
+        "1280": "/media/img/mls-26-1826-p50-1280.webp",
+        "2000": "/media/img/mls-26-1826-p50-2000.webp"
+      },
+      "width": 1320,
+      "height": 882,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Acceso del desarrollo",
+        "en": "Community entrance"
+      },
+      "source": "flexmls:mls-26-1826/50-20260511203604545775.jpg",
+      "amenity": "security"
+    },
+    {
+      "id": "mls-26-1832-p28",
+      "kind": "aerial",
+      "group": "amenities",
+      "sizes": {
+        "640": "/media/img/mls-26-1832-p28-640.webp",
+        "1280": "/media/img/mls-26-1832-p28-1280.webp",
+        "2000": "/media/img/mls-26-1832-p28-2000.webp"
+      },
+      "width": 1592,
+      "height": 1194,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Vista aérea de canchas",
+        "en": "Aerial of courts"
+      },
+      "source": "flexmls:mls-26-1832/28-20260507032152100277.jpg",
+      "amenity": "padel"
+    },
+    {
+      "id": "mls-26-1832-p29",
+      "kind": "photo",
+      "group": "amenities",
+      "sizes": {
+        "640": "/media/img/mls-26-1832-p29-640.webp",
+        "1280": "/media/img/mls-26-1832-p29-1280.webp",
+        "2000": "/media/img/mls-26-1832-p29-2000.webp"
+      },
+      "width": 1536,
+      "height": 1024,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Alberca",
+        "en": "Pool"
+      },
+      "source": "flexmls:mls-26-1832/29-20260415055645651310.jpg",
+      "amenity": "pool"
+    },
+    {
+      "id": "mls-26-1832-p30",
+      "kind": "photo",
+      "group": "amenities",
+      "sizes": {
+        "640": "/media/img/mls-26-1832-p30-640.webp",
+        "1280": "/media/img/mls-26-1832-p30-1280.webp",
+        "2000": "/media/img/mls-26-1832-p30-2000.webp"
+      },
+      "width": 1865,
+      "height": 1040,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Alberca y casa club",
+        "en": "Pool and clubhouse"
+      },
+      "source": "flexmls:mls-26-1832/30-20260507172435052056.jpg",
+      "amenity": "pool"
+    },
+    {
+      "id": "fh-proyecto",
+      "kind": "render",
+      "group": "development",
+      "sizes": {
+        "640": "/media/img/fh-proyecto-640.webp",
+        "1280": "/media/img/fh-proyecto-1280.webp",
+        "2000": "/media/img/fh-proyecto-2000.webp"
+      },
+      "width": 1600,
+      "height": 1016,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Plano maestro: vista 3D con Torres A a D (render con fondo negro)",
+        "en": "Master plan: 3D view with Towers A to D (render on black background)"
+      },
+      "source": "fh:fh/proyecto.webp"
+    },
+    {
+      "id": "fh-photo-header-desarrollos-solara-del-mar",
+      "kind": "render",
+      "group": "development",
+      "sizes": {
+        "640": "/media/img/fh-photo-header-desarrollos-solara-del-mar-640.webp",
+        "1280": "/media/img/fh-photo-header-desarrollos-solara-del-mar-1280.webp",
+        "2000": "/media/img/fh-photo-header-desarrollos-solara-del-mar-2000.webp"
+      },
+      "width": 1920,
+      "height": 845,
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "label": {
+        "es": "Acceso principal de Solara del Mar (render)",
+        "en": "Solara del Mar main entrance (render)"
+      },
+      "source": "fh:fh/photo-header-desarrollos-solara-del-mar.webp"
+    }
+  ],
+  "video": {
+    "poster": "/media/cover-poster.webp",
+    "posterLandscape": "/media/cover-posterLandscape.webp"
+  }
+}

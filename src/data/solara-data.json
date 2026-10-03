@@ -1,0 +1,672 @@
+{
+  "meta": {
+    "development": "Solara del Mar",
+    "syncedAt": "2026-09-29",
+    "verify": {
+      "es": "Datos del MLS BCS al 29 sep 2026. Información considerada confiable, pero no garantizada.",
+      "en": "Data from the BCS MLS as of Sep 29, 2026. Information deemed reliable but not guaranteed."
+    },
+    "sources": {}
+  },
+  "headline": {
+    "name": {
+      "es": "Solara del Mar",
+      "en": "Solara del Mar"
+    },
+    "place": {
+      "es": "El Tezal, Cabo San Lucas",
+      "en": "El Tezal, Cabo San Lucas"
+    },
+    "type": {
+      "es": "Casas y condominios con vista al Arco",
+      "en": "Homes and condominiums facing the Arch"
+    },
+    "developer": {
+      "es": "Desarrollado por Inmobiliaria FH",
+      "en": "Developed by Inmobiliaria FH"
+    },
+    "source": "fh"
+  },
+  "units": [
+    {
+      "id": "26-2288",
+      "key": "condo-2br",
+      "kind": "condo",
+      "name": {
+        "es": "Condominio de 2 recámaras",
+        "en": "Two-bedroom condominium"
+      },
+      "short": {
+        "es": "Condo 2 rec.",
+        "en": "2-BR condo"
+      },
+      "price": {
+        "usd": 413080
+      },
+      "rooms": {
+        "bedrooms": 2,
+        "bathsFull": 2,
+        "bathsHalf": 0
+      },
+      "areas": {
+        "total": {
+          "m2": 135,
+          "sqft": 1452.6
+        },
+        "ac": {
+          "m2": 112,
+          "sqft": 1205.12
+        },
+        "terraces": {
+          "m2": 23,
+          "sqft": 247.48
+        }
+      },
+      "level": {
+        "es": "Planta baja, un nivel",
+        "en": "Ground floor, single level"
+      },
+      "parking": {
+        "spaces": 1,
+        "kind": "carport"
+      },
+      "views": {
+        "primary": {
+          "es": "Vista local",
+          "en": "Local view"
+        },
+        "secondary": {
+          "es": "Vista local",
+          "en": "Local view"
+        }
+      },
+      "sellerFinancing": true,
+      "features": [
+        {
+          "id": "terrace",
+          "es": "Terraza",
+          "en": "Terrace"
+        },
+        {
+          "id": "wine",
+          "es": "Cava de vinos",
+          "en": "Wine fridge"
+        }
+      ],
+      "appliances": [
+        {
+          "id": "range",
+          "es": "Estufa eléctrica y parrilla",
+          "en": "Electric range and cooktop"
+        },
+        {
+          "id": "oven",
+          "es": "Horno eléctrico",
+          "en": "Electric oven"
+        },
+        {
+          "id": "fridge",
+          "es": "Refrigerador con congelador",
+          "en": "Refrigerator/freezer"
+        },
+        {
+          "id": "dishwasher",
+          "es": "Lavavajillas",
+          "en": "Dishwasher"
+        },
+        {
+          "id": "microwave",
+          "es": "Microondas",
+          "en": "Microwave"
+        }
+      ],
+      "climate": {
+        "es": "Aire acondicionado de ventana · calentador eléctrico",
+        "en": "Window A/C units · electric water heater"
+      },
+      "source": "mls"
+    },
+    {
+      "id": "26-1833",
+      "key": "ph-2br",
+      "kind": "penthouse",
+      "name": {
+        "es": "Penthouse de 2 recámaras",
+        "en": "Two-bedroom penthouse"
+      },
+      "short": {
+        "es": "PH 2 rec.",
+        "en": "2-BR penthouse"
+      },
+      "price": {
+        "usd": 597080
+      },
+      "rooms": {
+        "bedrooms": 2,
+        "bathsFull": 2,
+        "bathsHalf": 0
+      },
+      "areas": {
+        "total": {
+          "m2": 242,
+          "sqft": 2603.92
+        },
+        "ac": {
+          "m2": 112,
+          "sqft": 1205.12
+        },
+        "terraces": {
+          "m2": 130,
+          "sqft": 1398.8
+        }
+      },
+      "level": {
+        "es": "Piso 4 de 4, con rooftop privado",
+        "en": "Floor 4 of 4, with a private rooftop"
+      },
+      "parking": {
+        "spaces": 2,
+        "kind": "carport"
+      },
+      "views": {
+        "primary": {
+          "es": "El mar",
+          "en": "The ocean"
+        },
+        "secondary": {
+          "es": "La ciudad",
+          "en": "The city"
+        }
+      },
+      "sellerFinancing": false,
+      "features": [
+        {
+          "id": "rooftop",
+          "es": "Rooftop privado",
+          "en": "Private rooftop"
+        },
+        {
+          "id": "jacuzzi",
+          "es": "Jacuzzi",
+          "en": "Hot tub"
+        },
+        {
+          "id": "wine",
+          "es": "Cava de vinos",
+          "en": "Wine fridge"
+        }
+      ],
+      "appliances": [
+        {
+          "id": "range",
+          "es": "Estufa eléctrica",
+          "en": "Electric range"
+        }
+      ],
+      "climate": {
+        "es": "Minisplits",
+        "en": "Mini-split A/C"
+      },
+      "source": "mls"
+    },
+    {
+      "id": "26-1834",
+      "key": "ph-3br",
+      "kind": "penthouse",
+      "name": {
+        "es": "Penthouse de 3 recámaras",
+        "en": "Three-bedroom penthouse"
+      },
+      "short": {
+        "es": "PH 3 rec.",
+        "en": "3-BR penthouse"
+      },
+      "price": {
+        "usd": 735080
+      },
+      "rooms": {
+        "bedrooms": 3,
+        "bathsFull": 3,
+        "bathsHalf": 0
+      },
+      "areas": {
+        "total": {
+          "m2": 274,
+          "sqft": 2948.24
+        },
+        "ac": {
+          "m2": 140,
+          "sqft": 1506.4
+        },
+        "terraces": {
+          "m2": 134,
+          "sqft": 1441.84
+        }
+      },
+      "level": {
+        "es": "Piso 4 de 4, con rooftop privado",
+        "en": "Floor 4 of 4, with a private rooftop"
+      },
+      "parking": {
+        "spaces": 2,
+        "kind": null
+      },
+      "views": {
+        "primary": {
+          "es": "El Arco",
+          "en": "The Arch"
+        },
+        "secondary": {
+          "es": "El mar",
+          "en": "The ocean"
+        }
+      },
+      "sellerFinancing": false,
+      "features": [
+        {
+          "id": "rooftop",
+          "es": "Rooftop privado",
+          "en": "Private rooftop"
+        },
+        {
+          "id": "wine",
+          "es": "Cava de vinos",
+          "en": "Wine fridge"
+        }
+      ],
+      "appliances": [
+        {
+          "id": "range",
+          "es": "Estufa eléctrica",
+          "en": "Electric range"
+        }
+      ],
+      "climate": {
+        "es": "Minisplits",
+        "en": "Mini-split A/C"
+      },
+      "source": "mls"
+    },
+    {
+      "id": "26-1826",
+      "key": "casa-laurel",
+      "kind": "house",
+      "model": "Laurel",
+      "name": {
+        "es": "Casa Laurel",
+        "en": "Casa Laurel"
+      },
+      "short": {
+        "es": "Casa Laurel",
+        "en": "Casa Laurel"
+      },
+      "price": {
+        "usd": 643080
+      },
+      "rooms": {
+        "bedrooms": 3,
+        "bathsFull": 3,
+        "bathsHalf": 1
+      },
+      "areas": {
+        "total": {
+          "m2": 211.64,
+          "sqft": 2277.25
+        },
+        "ac": {
+          "m2": 200,
+          "sqft": 2152
+        },
+        "terraces": {
+          "m2": 27.3,
+          "sqft": 293.75
+        },
+        "lot": {
+          "m2": 240
+        }
+      },
+      "level": {
+        "es": "Dos niveles y rooftop",
+        "en": "Two stories plus rooftop"
+      },
+      "parking": {
+        "spaces": 2,
+        "kind": "garage"
+      },
+      "views": {
+        "primary": null,
+        "secondary": {
+          "es": "El Arco",
+          "en": "The Arch"
+        }
+      },
+      "sellerFinancing": false,
+      "features": [
+        {
+          "id": "rooftop",
+          "es": "Rooftop",
+          "en": "Rooftop terrace"
+        },
+        {
+          "id": "patio",
+          "es": "Patio y jardín privado",
+          "en": "Patio and private garden"
+        },
+        {
+          "id": "wall",
+          "es": "Barda perimetral",
+          "en": "Perimeter wall"
+        },
+        {
+          "id": "cistern",
+          "es": "Cisterna de 20,000 L",
+          "en": "20,000 L water tank"
+        },
+        {
+          "id": "wine",
+          "es": "Cava de vinos",
+          "en": "Wine fridge"
+        }
+      ],
+      "appliances": [
+        {
+          "id": "range",
+          "es": "Estufa eléctrica y parrilla",
+          "en": "Electric range and cooktop"
+        }
+      ],
+      "climate": {
+        "es": "Minisplits · calentador de tanque",
+        "en": "Mini-split A/C · tank water heater"
+      },
+      "source": "mls"
+    },
+    {
+      "id": "26-2355",
+      "key": "casa-pitahaya",
+      "kind": "house",
+      "model": "Pitahaya",
+      "name": {
+        "es": "Casa Pitahaya",
+        "en": "Casa Pitahaya"
+      },
+      "short": {
+        "es": "Casa Pitahaya",
+        "en": "Casa Pitahaya"
+      },
+      "price": {
+        "usd": 731400
+      },
+      "rooms": {
+        "bedrooms": 3,
+        "bathsFull": 3,
+        "bathsHalf": 1
+      },
+      "areas": {
+        "total": {
+          "m2": 218.9,
+          "sqft": 2355.36
+        },
+        "ac": {
+          "m2": 211.8,
+          "sqft": 2278.97
+        },
+        "terraces": {
+          "m2": 57,
+          "sqft": 613.32
+        },
+        "lot": {
+          "m2": 240
+        }
+      },
+      "level": {
+        "es": "Dos niveles y rooftop",
+        "en": "Two stories plus rooftop"
+      },
+      "parking": {
+        "spaces": 2,
+        "kind": "carport"
+      },
+      "views": {
+        "primary": {
+          "es": "El mar",
+          "en": "The ocean"
+        },
+        "secondary": {
+          "es": "Vista local",
+          "en": "Local view"
+        }
+      },
+      "sellerFinancing": true,
+      "features": [
+        {
+          "id": "rooftop",
+          "es": "Rooftop",
+          "en": "Rooftop terrace"
+        },
+        {
+          "id": "patio",
+          "es": "Patio y deck",
+          "en": "Patio and deck"
+        },
+        {
+          "id": "wall",
+          "es": "Barda perimetral",
+          "en": "Perimeter wall"
+        },
+        {
+          "id": "wine",
+          "es": "Cava de vinos",
+          "en": "Wine fridge"
+        }
+      ],
+      "appliances": [
+        {
+          "id": "range",
+          "es": "Estufa eléctrica",
+          "en": "Electric range"
+        }
+      ],
+      "climate": {
+        "es": "Minisplits · calentador de tanque",
+        "en": "Mini-split A/C · tank water heater"
+      },
+      "source": "mls"
+    },
+    {
+      "id": "26-1832",
+      "key": "casa-agave",
+      "kind": "house",
+      "model": "Agave",
+      "name": {
+        "es": "Casa Agave",
+        "en": "Casa Agave"
+      },
+      "short": {
+        "es": "Casa Agave",
+        "en": "Casa Agave"
+      },
+      "price": {
+        "usd": 827080
+      },
+      "rooms": {
+        "bedrooms": 3,
+        "bathsFull": 3,
+        "bathsHalf": 1
+      },
+      "areas": {
+        "total": {
+          "m2": 296.35,
+          "sqft": 3188.73
+        },
+        "ac": {
+          "m2": 256.75,
+          "sqft": 2762.63
+        },
+        "terraces": {
+          "m2": 39.64,
+          "sqft": 426.53
+        },
+        "lot": {
+          "m2": 288
+        }
+      },
+      "level": {
+        "es": "Dos niveles con doble altura y rooftop",
+        "en": "Two stories with double-height living and rooftop"
+      },
+      "parking": {
+        "spaces": 2,
+        "kind": "garage"
+      },
+      "views": {
+        "primary": {
+          "es": "Vista local",
+          "en": "Local view"
+        },
+        "secondary": {
+          "es": "El mar",
+          "en": "The ocean"
+        }
+      },
+      "sellerFinancing": true,
+      "features": [
+        {
+          "id": "rooftop",
+          "es": "Rooftop",
+          "en": "Rooftop terrace"
+        },
+        {
+          "id": "double-height",
+          "es": "Doble altura",
+          "en": "Double-height living"
+        },
+        {
+          "id": "patio",
+          "es": "Patio y deck",
+          "en": "Patio and deck"
+        },
+        {
+          "id": "cistern",
+          "es": "Cisterna de 10,000 L",
+          "en": "10,000 L water tank"
+        },
+        {
+          "id": "wine",
+          "es": "Cava de vinos",
+          "en": "Wine fridge"
+        }
+      ],
+      "appliances": [
+        {
+          "id": "range",
+          "es": "Estufa eléctrica y parrilla",
+          "en": "Electric range and cooktop"
+        }
+      ],
+      "climate": {
+        "es": "Minisplits · calentador de tanque",
+        "en": "Mini-split A/C · tank water heater"
+      },
+      "source": "mls"
+    }
+  ],
+  "common": {
+    "construction": {
+      "es": "Terminada",
+      "en": "Completed",
+      "year": 2026,
+      "source": "mls"
+    },
+    "delivery": {
+      "es": "Se entregan sin amueblar",
+      "en": "Delivered unfurnished",
+      "source": "mls"
+    },
+    "pets": {
+      "allowed": true,
+      "source": "mls"
+    },
+    "flooring": {
+      "es": "Pisos de mármol",
+      "en": "Marble floors",
+      "source": "mls"
+    },
+    "hoa": {
+      "amount": 350,
+      "currency": null,
+      "period": "month",
+      "source": "mls"
+    },
+    "title": {
+      "es": "Escritura",
+      "en": "Deed (escritura)",
+      "source": "mls"
+    },
+    "utilities": {
+      "electricity": {
+        "es": "CFE",
+        "en": "CFE"
+      },
+      "water": {
+        "es": "Municipal",
+        "en": "Municipal"
+      },
+      "internet": {
+        "es": "Fibra óptica o Infinitum, según la unidad",
+        "en": "Fiber or Infinitum, depending on the unit"
+      },
+      "source": "mls"
+    },
+    "showing": {
+      "es": "Solo con cita y acompañado por un asesor",
+      "en": "By appointment only, accompanied by an advisor",
+      "source": "mls"
+    },
+    "moreModels": {
+      "es": "El desarrollo tiene otros modelos de casa y condominio. Un asesor le confirma qué hay disponible además de estas seis unidades.",
+      "en": "The development has other home and condominium models. An advisor confirms what is available beyond these six units.",
+      "source": "fh"
+    }
+  },
+  "buying": {
+    "trust": {
+      "es": "En zona restringida, la compra para extranjeros se hace mediante fideicomiso bancario: no es un arrendamiento y permite usar, mejorar, vender y heredar la propiedad.",
+      "en": "In the restricted zone, foreign buyers purchase through a bank trust (fideicomiso), which is not a lease: it lets them use, improve, sell and pass on the property.",
+      "source": "general"
+    },
+    "payment": {
+      "es": "Algunas unidades tienen financiamiento directo del desarrollador y planes de pago. Un asesor le confirma las condiciones vigentes para la unidad que le interese.",
+      "en": "Some units offer developer financing and payment plans. An advisor confirms the current terms for the unit you are interested in.",
+      "source": "mls"
+    }
+  },
+  "disclaimers": {
+    "legal": [
+      {
+        "id": "equal-housing",
+        "es": "Equal Housing Opportunity.",
+        "en": "Equal Housing Opportunity."
+      },
+      {
+        "id": "not-an-offer",
+        "es": "Not an offer where prohibited.",
+        "en": "Not an offer where prohibited."
+      },
+      {
+        "id": "pricing-note",
+        "es": "Precios e información sujetos a cambio sin previo aviso; no constituyen una oferta.",
+        "en": "Prices and information subject to change without notice; they do not constitute an offer."
+      }
+    ],
+    "aiNotice": {
+      "es": "La conversación la conduce una concierge de inteligencia artificial de Ronival Real Estate. No se graba la voz; solo se guarda el texto para que un asesor le dé seguimiento.",
+      "en": "The conversation is conducted by a Ronival Real Estate AI concierge. Your voice is not recorded; only the text is kept so an advisor can follow up."
+    },
+    "mapCredit": {
+      "es": "Mapa © colaboradores de OpenStreetMap",
+      "en": "Map © OpenStreetMap contributors"
+    }
+  },
+  "doNotSay": []
+}

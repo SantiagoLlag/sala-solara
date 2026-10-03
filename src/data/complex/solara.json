@@ -1,0 +1,54 @@
+{
+  "id": "solara-del-mar",
+  "name": { "es": "Solara del Mar", "en": "Solara del Mar" },
+  "note": "Datos del desarrollo. Amenidades: Common Amenities de los 6 reportes de FlexMLS (29 sep 2026); la casa club, del sitio de Inmobiliaria FH.",
+  "amenities": [
+    { "id": "clubhouse", "label": { "es": "Casa club", "en": "Clubhouse" }, "source": "fh" },
+    { "id": "pool", "label": { "es": "Alberca con calefacción", "en": "Heated pool" }, "source": "mls" },
+    { "id": "bar", "label": { "es": "Swim-up bar", "en": "Swim-up bar" }, "source": "mls" },
+    { "id": "restaurant", "label": { "es": "Restaurante y bar", "en": "Restaurant and bar" }, "source": "mls" },
+    { "id": "gym", "label": { "es": "Gimnasio", "en": "Gym" }, "source": "mls" },
+    { "id": "pickleball", "label": { "es": "Pickleball", "en": "Pickleball" }, "source": "mls" },
+    { "id": "padel", "label": { "es": "Pádel", "en": "Padel" }, "source": "mls" },
+    { "id": "kids", "label": { "es": "Área infantil", "en": "Kids' park" }, "source": "mls" },
+    { "id": "firepit", "label": { "es": "Fogatero", "en": "Fire pit" }, "source": "mls" },
+    { "id": "picnic", "label": { "es": "Área de picnic", "en": "Picnic area" }, "source": "mls" },
+    { "id": "gardens", "label": { "es": "Jardines", "en": "Gardens" }, "source": "mls" },
+    { "id": "elevator", "label": { "es": "Elevador en las torres", "en": "Elevators in the towers" }, "source": "mls" },
+    { "id": "security", "label": { "es": "Acceso controlado con seguridad", "en": "Gated, with security" }, "source": "mls" }
+  ],
+  "location": {
+    "neighborhood": "El Tezal",
+    "city": "Cabo San Lucas",
+    "state": "B.C.S.",
+    "lat": 22.915149,
+    "lng": -109.89137,
+    "source": "mls",
+    "directions": {
+      "es": "En la ladera de El Tezal, sobre Av. Paseo del Sol, con vista al Arco y al Mar de Cortés.",
+      "en": "On the El Tezal hillside, off Av. Paseo del Sol, looking toward the Arch and the Sea of Cortez.",
+      "source": "fh"
+    },
+    "highlights": [
+      {
+        "es": "A unos pasos de Delmar International School y a minutos de las playas y restaurantes de Cabo.",
+        "en": "Steps from Delmar International School and minutes from Cabo's beaches and dining.",
+        "source": "mls-remarks"
+      },
+      {
+        "es": "No es frente de playa: la playa nadable más cercana es El Médano.",
+        "en": "It is not beachfront: the nearest swimmable beach is El Médano.",
+        "source": "fh"
+      }
+    ],
+    "places": [
+      { "id": "solara", "primary": true, "label": { "es": "Solara del Mar", "en": "Solara del Mar" }, "lat": 22.915149, "lng": -109.89137, "source": "mls", "labelSide": "n" },
+      { "id": "school", "label": { "es": "Delmar International School", "en": "Delmar International School" }, "lat": 22.9129003, "lng": -109.8934588, "source": "osm", "labelSide": "w" },
+      { "id": "costco", "label": { "es": "Costco", "en": "Costco" }, "lat": 22.9040638, "lng": -109.8824727, "source": "osm", "labelSide": "e" },
+      { "id": "medano", "label": { "es": "Playa El Médano", "en": "El Médano Beach" }, "lat": 22.8950604, "lng": -109.8936195, "source": "osm", "labelSide": "e" },
+      { "id": "puerto-paraiso", "label": { "es": "Puerto Paraíso", "en": "Puerto Paraíso" }, "lat": 22.8870163, "lng": -109.9093993, "source": "osm", "labelSide": "w" },
+      { "id": "marina", "label": { "es": "Marina Cabo San Lucas", "en": "Cabo San Lucas Marina" }, "lat": 22.8825142, "lng": -109.9105005, "source": "osm", "labelSide": "s" },
+      { "id": "arch", "label": { "es": "El Arco", "en": "The Arch" }, "lat": 22.8760239, "lng": -109.8945633, "source": "osm", "labelSide": "e" }
+    ]
+  }
+}

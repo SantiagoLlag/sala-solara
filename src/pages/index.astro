@@ -1,0 +1,218 @@
+---
+// Sala Solara del Mar — vista privada. Una sola página: portada + salón + resumen.
+// Los datos llegan al navegador como un bloque JSON saneado: sin doNotSay ni fuentes internas.
+// Fuente oficial de cada cifra: FlexMLS (src/data/solara-data.json).
+import listing from '../data/solara-data.json';
+import complex from '../data/complex/solara.json';
+import map from '../data/map.json';
+import media from '../data/media.json';
+import '../styles/sala.css';
+
+const { doNotSay, meta, ...publicListing } = listing as any;
+const clientData = {
+  listing: { ...publicListing, meta: { development: meta.development, syncedAt: meta.syncedAt, verify: meta.verify } },
+  complex,
+  map,
+  media,
+};
+
+const X = listing as any;
+const fmt = (n: number, lang: 'es' | 'en') => new Intl.NumberFormat(lang === 'es' ? 'es-MX' : 'en-US', { maximumFractionDigits: 0 }).format(n);
+const minPrice = Math.min(...X.units.map((u: any) => u.price.usd));
+const nUnits = X.units.length;
+const coverLine = {
+  es: [X.headline.type.es, `${nUnits} residencias terminadas`, `Desde USD ${fmt(minPrice, 'es')}`],
+  en: [X.headline.type.en, `${nUnits} completed residences`, `From USD ${fmt(minPrice, 'en')}`],
+};
+const place = { es: `${complex.name.es} · ${complex.location.city}`, en: `${complex.name.en} · ${complex.location.city}` };
+const legal = X.disclaimers.legal.filter((l: any) => l.id !== 'pricing-note');
+const ai = X.disclaimers.aiNotice;
+const logo = '/brand/ronival-logo-white-800.webp';
+const V = (media as any).video;
+---
+<!doctype html>
+<html lang="en" data-lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="robots" content="noindex,nofollow,noarchive" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="theme-color" content="#0d203b" />
+    <meta name="color-scheme" content="dark" />
+    <title>Solara del Mar · Sala privada</title>
+    <script is:inline>
+      // Idioma antes del primer pintado: navigator.language; en duda, inglés.
+      (function () {
+        var l = 'en';
+        try {
+          var s = localStorage.getItem('sala-lang');
+          if (s === 'es' || s === 'en') l = s;
+          else {
+            var n = ((navigator.languages && navigator.languages[0]) || navigator.language || 'en').toLowerCase();
+            l = n.indexOf('es') === 0 ? 'es' : 'en';
+          }
+        } catch (e) {}
+        document.documentElement.lang = l;
+        document.documentElement.dataset.lang = l;
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@400;500&display=swap"
+    />
+    <link rel="preload" as="image" href={V.poster} fetchpriority="high" media="not all and (min-width: 760px) and (orientation: landscape)" />
+    <link rel="preload" as="image" href={V.posterLandscape} fetchpriority="high" media="(min-width: 760px) and (orientation: landscape)" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230d203b'/%3E%3Cpath d='M4 19c4-5 8-5 12 0s8 5 12 0' stroke='%239ad2f8' stroke-width='2' fill='none'/%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <a class="skip" href="#salon-main">
+      <span lang="es">Ir al contenido</span><span lang="en">Skip to content</span>
+    </a>
+
+    <!-- ============ PORTADA ============ -->
+    <section id="cover" class="cover" aria-labelledby="cover-title">
+      <div class="cover__media" aria-hidden="true">
+        <picture>
+          <source media="(min-width: 760px) and (orientation: landscape)" srcset={V.posterLandscape} />
+          <img class="cover__poster" src={V.poster} alt="" fetchpriority="high" />
+        </picture>
+        <video
+          id="hero-video"
+          class="cover__video"
+          muted
+          loop
+          playsinline
+          preload="none"
+          data-vertical={V.heroVertical}
+          data-landscape={V.heroLandscape}
+          data-poster={V.poster}
+          data-poster-landscape={V.posterLandscape}
+        ></video>
+        <div class="cover__scrim"></div>
+      </div>
+
+      <header class="cover__top">
+        <img class="cover__logo" src={logo} alt="Ronival Real Estate" width="800" height="237" />
+        <div class="langtoggle" role="group" aria-label="Idioma / Language">
+          <button type="button" data-set-lang="es" lang="es">ES</button>
+          <button type="button" data-set-lang="en" lang="en">EN</button>
+        </div>
+      </header>
+
+      <div class="cover__body">
+        <p class="cover__prepared"><span lang="es">Preparado para usted</span><span lang="en">Prepared for you</span></p>
+        <div class="horizon" aria-hidden="true"><span></span></div>
+        <h1 id="cover-title" class="cover__title" tabindex="-1">
+          <span class="cover__place"><span lang="es">{place.es}</span><span lang="en">{place.en}</span></span>
+          <span class="cover__line" lang="es">{coverLine.es.map((p, i) => <span class="cover__seg">{p}{i < 2 && <span class="sep" aria-hidden="true"> · </span>}</span>)}</span>
+          <span class="cover__line" lang="en">{coverLine.en.map((p, i) => <span class="cover__seg">{p}{i < 2 && <span class="sep" aria-hidden="true"> · </span>}</span>)}</span>
+        </h1>
+
+        <div class="cover__actions">
+          <div class="cover__action">
+            <button type="button" class="btn btn--primary btn--cover" id="btn-talk" aria-describedby="ai-notice">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3Z"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>
+              <span class="btn__stack">
+                <span class="btn__main"><span lang="es">Conversar</span><span lang="en">Talk</span></span>
+                <span class="btn__sub"><span lang="es">con la concierge</span><span lang="en">with the concierge</span></span>
+              </span>
+            </button>
+            <p class="cover__ai" id="ai-notice">
+              <span lang="es">{ai.es}</span><span lang="en">{ai.en}</span>
+            </p>
+          </div>
+          <div class="cover__action">
+            <button type="button" class="btn btn--primary btn--cover" id="btn-browse">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+              <span class="btn__stack">
+                <span class="btn__main"><span lang="es">Solo mirar</span><span lang="en">Just browse</span></span>
+                <span class="btn__sub"><span lang="es">explorar a mi ritmo</span><span lang="en">at my own pace</span></span>
+              </span>
+            </button>
+            <p class="cover__ai cover__ai--quiet">
+              <span lang="es">Sin micrófono. Toque las residencias, el mapa y el comparador.</span>
+              <span lang="en">No microphone. Tap the residences, the map and the comparison.</span>
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <footer class="legal legal--cover">
+        {legal.map((l: any) => (l.es === l.en ? <span class="legal__item">{l.en}</span> : <span class="legal__item"><span lang="es">{l.es}</span><span lang="en">{l.en}</span></span>))}
+        <span class="legal__item"><span lang="es">Vista privada. No es una oferta pública.</span><span lang="en">Private preview. Not a public offering.</span></span>
+      </footer>
+    </section>
+
+    <!-- ============ SALÓN ============ -->
+    <main id="salon" class="salon" hidden aria-label="Sala privada">
+      <div class="stage" id="stage-wrap">
+        <div class="stage__layers" id="stage" aria-live="off"></div>
+        <div class="stage__top">
+          <button type="button" class="stage__home" id="btn-home">
+            <img class="stage__logo" src={logo} alt="" width="800" height="237" />
+            <span class="sr-only"><span lang="es">Ronival Real Estate · Volver a la portada</span><span lang="en">Ronival Real Estate · Back to the cover</span></span>
+          </button>
+          <p class="stage__title" id="stage-title"></p>
+          <div class="langtoggle langtoggle--small" role="group" aria-label="Idioma / Language">
+            <button type="button" data-set-lang="es" lang="es">ES</button>
+            <button type="button" data-set-lang="en" lang="en">EN</button>
+          </div>
+        </div>
+        <button type="button" class="pending" id="pending" hidden></button>
+      </div>
+
+      <section class="ficha" id="ficha" aria-labelledby="ficha-title" tabindex="-1" data-open="false">
+        <button type="button" class="ficha__handle" id="ficha-handle" aria-expanded="false" aria-controls="ficha-body">
+          <span class="ficha__grip" aria-hidden="true"></span>
+          <span class="ficha__handle-label" id="ficha-handle-label"></span>
+          <svg class="ico chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="ficha__body" id="ficha-body"></div>
+      </section>
+
+      <section class="transcript" id="transcript" aria-labelledby="transcript-toggle" data-open="false" data-has="false">
+        <header class="transcript__head">
+          <h2 class="transcript__title"><button type="button" class="transcript__toggle" id="transcript-toggle" aria-expanded="false" aria-controls="transcript-log"><span id="transcript-title"></span><svg class="ico chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></h2>
+          <button type="button" class="iconbtn transcript__close" id="transcript-close"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="sr-only" data-ui="composer.close"></span></button>
+        </header>
+        <ol class="transcript__log" id="transcript-log" aria-live="polite" aria-relevant="additions"></ol>
+        <form class="composer" id="composer" autocomplete="off">
+          <label class="sr-only" for="composer-input" data-ui="composer.label"></label>
+          <input id="composer-input" class="composer__input" type="text" enterkeyhint="send" />
+          <button type="submit" class="btn btn--small" data-ui="composer.send"></button>
+        </form>
+      </section>
+
+      <div class="dock" id="salon-main" tabindex="-1">
+        <div class="voiceline">
+          <canvas id="wave" class="wave" aria-hidden="true"></canvas>
+          <p class="voiceline__status" id="status"></p>
+        </div>
+        <div class="subtitle" id="subtitle" aria-hidden="true"><p id="subtitle-text"></p></div>
+        <p class="sr-only" id="subtitle-live" aria-live="polite"></p>
+        <div class="controls" id="controls" role="toolbar"></div>
+      </div>
+
+      <nav class="chapters" id="chapters"><ul id="chapters-list"></ul></nav>
+
+      <footer class="legal legal--salon" id="salon-legal">
+        {legal.map((l: any) => (l.es === l.en ? <span class="legal__item">{l.en}</span> : <span class="legal__item"><span lang="es">{l.es}</span><span lang="en">{l.en}</span></span>))}
+      </footer>
+    </main>
+
+    <!-- ============ RESUMEN ============ -->
+    <section id="summary" class="summary" hidden aria-labelledby="summary-title" tabindex="-1"></section>
+
+    <!-- ============ DIÁLOGOS ============ -->
+    <dialog id="notice" class="notice" aria-labelledby="notice-title"></dialog>
+    <dialog id="contact" class="sheet" aria-labelledby="contact-title"></dialog>
+    <dialog id="lightbox" class="lightbox" aria-label="Vista ampliada"></dialog>
+
+    <script type="application/json" id="sala-data" set:html={JSON.stringify(clientData)}></script>
+    <script>
+      import '../scripts/sala.js';
+    </script>
+  </body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "name": "sala-solara",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && node scripts/add-gate.mjs",
+    "preview": "astro preview",
+    "media": "python3 scripts/build-media.py && python3 scripts/build-map.py"
+  },
+  "dependencies": {
+    "@astrojs/vercel": "^10.0.8",
+    "@elevenlabs/client": "^1.15.1",
+    "@vercel/functions": "^3.9.9",
+    "astro": "^6.4.6",
+    "nodemailer": "^7.0.13"
+  }
+}

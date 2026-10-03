@@ -1,0 +1,63 @@
+{
+  "image": "map-location",
+  "imageWidth": 2037,
+  "imageHeight": 3088,
+  "metersPerPixel": 2.2002,
+  "sizes": {
+    "1280": "/media/img/map-location-1280.webp",
+    "2000": "/media/img/map-location-2000.webp",
+    "2800": "/media/img/map-location-2800.webp"
+  },
+  "places": [
+    {
+      "id": "solara",
+      "at": [
+        1257.3,
+        554.2
+      ]
+    },
+    {
+      "id": "school",
+      "at": [
+        1159.9,
+        668.0
+      ]
+    },
+    {
+      "id": "costco",
+      "at": [
+        1671.9,
+        1115.1
+      ]
+    },
+    {
+      "id": "medano",
+      "at": [
+        1152.4,
+        1570.5
+      ]
+    },
+    {
+      "id": "puerto-paraiso",
+      "at": [
+        417.1,
+        1977.5
+      ]
+    },
+    {
+      "id": "marina",
+      "at": [
+        365.7,
+        2205.2
+      ]
+    },
+    {
+      "id": "arch",
+      "at": [
+        1108.5,
+        2533.5
+      ]
+    }
+  ],
+  "credit": "© OpenStreetMap contributors"
+}
