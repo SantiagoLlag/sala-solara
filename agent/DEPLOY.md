@@ -23,7 +23,7 @@ Armado previsto (el mismo de las salas anteriores): dos agentes, uno por idioma,
 - **Tools:** 8 client (`tools.json`, idéntico a `../src/scripts/tools.js`: `show_scene`, `show_visual`, `show_unit`, `show_specs`, `show_amenity`, `show_location`, `show_contact_form`, `note_for_advisor`; solo `show_contact_form` espera respuesta) + `language_detection`, `skip_turn`, `end_call`.
 - **Criterios post-llamada:** `reglas_duras`, `consultivo_no_guion`, `siguiente_paso_ganado` (texto en `deploy.py`, cada uno de 1,900 caracteres o menos).
 - **Data collection:** 16 campos (`data-collection.json`), incluidos residencias de interés (claves) y tipo preferido; sin datos de contacto ni personales.
-- **Privado:** `enable_auth: true`; la sala entra con signed URL (`/api/session?lang=es|en`).
+- **Privado:** `enable_auth: true`; la sala entra con signed URL (`POST /api/session`; see README, "Session endpoint").
 - **Reglas:** `rules.json` alimenta el linter gratis de `eval/run.py`.
 
 ## Crear los agentes (cuando Santiago lo decida)

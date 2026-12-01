@@ -7,33 +7,70 @@ const PUBLIC_AGENT_ID = (import.meta.env.PUBLIC_ELEVENLABS_AGENT_ID || '').trim(
 
 const fail = (reason, cause) => Object.assign(new Error(reason), { reason, cause });
 
-// Prefetch: la signed URL se pide al cargar la sala y se renueva; cada URL se usa una sola vez.
-let prefetched = null; // { at, lang, promise }
-const FRESH_MS = 8 * 60 * 1000;
-// Un agente por idioma: la signed URL depende del idioma del botón EN/ES.
-export function prefetchSession(lang) {
-  const promise = fetchSession(lang);
-  prefetched = { at: Date.now(), lang, promise };
-  // El SDK (~600 KB) solo se descarga si hay concierge conectada.
-  promise.then((s) => s?.mode === 'agent' && import('@elevenlabs/client').catch(() => {}));
-}
-export async function getSession(lang) {
-  const ok = prefetched && prefetched.lang === lang && Date.now() - prefetched.at < FRESH_MS;
-  const p = ok ? prefetched.promise : null;
-  prefetched = null;
-  const s = p ? await p : null;
-  if (s && s.mode === 'agent' && s.signedUrl) return s;
-  return fetchSession(lang);
-}
+// The signed URL is requested only when the visitor starts a conversation (voice or typed), never on page load or on
+// a timer: each URL opens a billed voice/LLM session, so the endpoint should not hand one to every page view.
 async function fetchSession(lang) {
   try {
-    const q = lang === 'es' || lang === 'en' ? `?lang=${lang}` : '';
-    const res = await fetch(`/api/session${q}`, { cache: 'no-store', headers: { Accept: 'application/json' } });
+    const token = TURNSTILE_SITE_KEY ? await turnstileToken().catch(() => null) : null;
+    const body = { lang: lang === 'es' || lang === 'en' ? lang : undefined, token: token || undefined };
+    const res = await fetch('/api/session', {
+      method: 'POST',
+      cache: 'no-store',
+      headers: { Accept: 'application/json', 'Content-Type': 'application/json' },
+      body: JSON.stringify(body),
+    });
     const ct = res.headers.get('content-type') || '';
     if (!ct.includes('application/json')) return { mode: 'no-agent' };
     return await res.json();
   } catch {
     return { mode: 'no-agent' };
+  }
+}
+
+// Optional bot check (Cloudflare Turnstile). Only with PUBLIC_TURNSTILE_SITE_KEY at build time; the server checks the
+// token when TURNSTILE_SECRET_KEY is set. The widget stays invisible unless Cloudflare needs the visitor to click.
+const TURNSTILE_SITE_KEY = (import.meta.env.PUBLIC_TURNSTILE_SITE_KEY || '').trim();
+let turnstileScript = null;
+function loadTurnstile() {
+  turnstileScript ||= new Promise((resolve, reject) => {
+    const s = document.createElement('script');
+    s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
+    s.async = true;
+    s.onload = () => (window.turnstile ? resolve(window.turnstile) : reject(new Error('turnstile')));
+    s.onerror = () => {
+      turnstileScript = null;
+      reject(new Error('turnstile'));
+    };
+    document.head.appendChild(s);
+  });
+  return turnstileScript;
+}
+async function turnstileToken() {
+  const ts = await loadTurnstile();
+  const box = document.createElement('div');
+  box.style.cssText = 'position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:9999';
+  document.body.appendChild(box);
+  let id;
+  try {
+    return await new Promise((resolve, reject) => {
+      const timer = setTimeout(() => reject(new Error('turnstile timeout')), 30000);
+      const done = (fn) => (v) => {
+        clearTimeout(timer);
+        fn(v);
+      };
+      id = ts.render(box, {
+        sitekey: TURNSTILE_SITE_KEY,
+        appearance: 'interaction-only',
+        callback: done(resolve),
+        'error-callback': done(() => reject(new Error('turnstile error'))),
+        'expired-callback': done(() => reject(new Error('turnstile expired'))),
+      });
+    });
+  } finally {
+    try {
+      if (id !== undefined) ts.remove(id);
+    } catch {}
+    box.remove();
   }
 }
 
@@ -44,7 +81,9 @@ export const isInAppBrowser = () => /(Instagram|FBAN|FBAV|WhatsApp|Line\/|GSA\/)
  * Inicia la conversación. Lanza Error con .reason: 'no-agent' | 'mic-denied' | 'connect-failed'.
  */
 export async function startVoice({ lang, clientTools, textOnly = false, onMessage, onMode, onStatus, onDisconnect, onUnhandledTool }) {
-  const session = await getSession(lang);
+  // The SDK download runs in parallel with the session request, so asking on click adds little delay.
+  import('@elevenlabs/client').catch(() => {});
+  const session = await fetchSession(lang);
   let cfg = null;
   if (session.mode === 'agent' && session.signedUrl) cfg = { signedUrl: session.signedUrl, connectionType: 'websocket' };
   else if (PUBLIC_AGENT_ID) cfg = { agentId: PUBLIC_AGENT_ID, connectionType: 'webrtc' };
