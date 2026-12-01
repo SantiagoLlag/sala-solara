@@ -50,6 +50,23 @@ Without environment variables the room works in "no agent" mode: tap-through plu
 
 Vercel with the Astro adapter. `npm run build` outputs the static site and the API routes, then `scripts/add-gate.mjs` injects the gate. Set `SALA_PASSWORD` to close the room; remove it to open it.
 
+## Session endpoint
+
+`/api/session` returns a signed URL, and each one opens a billed voice or text session. The room asks for one only when the visitor starts a conversation, never on page load. The endpoint accepts only a same-origin `POST` with a JSON body (`src/lib/session-guard.ts`, tests with `npm test`). Those checks stop other sites from using a visitor's browser; they do not stop a script that forges headers. The limits below do.
+
+| Variable | Where | Effect |
+|---|---|---|
+| `TURNSTILE_SECRET_KEY` | Vercel, server | With it set, `/api/session` requires a valid Cloudflare Turnstile token |
+| `PUBLIC_TURNSTILE_SITE_KEY` | Vercel, build | With it set, the room gets a token before asking for a session. Set both Turnstile keys or neither, then redeploy |
+| `SESSION_ALLOWED_ORIGINS` | Vercel, server | Optional. Extra origins allowed to call the endpoint, comma-separated, if the room is also served on another domain |
+
+Set up outside the code:
+
+1. **Rate limit.** In Vercel, Firewall, add a custom rule: request path equals `/api/session`, action Rate Limit with a fixed window of 60 seconds and 5 requests per IP, and Deny once the limit is hit.
+2. **Bot check.** In Cloudflare, Turnstile, add a widget limited to the room's hostname, and put its two keys in the variables above.
+3. **Call limits.** `agent/deploy.py` sets a concurrency limit and a daily limit on each agent (`AGENT_CONCURRENCY_LIMIT`, `DAILY_CALL_LIMIT`). Run it once per language to apply them; the verification output prints `call_limits`.
+4. **LLM key.** Give the room its own Anthropic API key, in a workspace of its own with a monthly spend limit, so abuse here cannot use up a key that other rooms share. Put it in `ANTHROPIC_API_KEY` in Vercel.
+
 ## Lineage
 
 A fork of the private sales room built for Pacific Villas at Oleada Los Cabos, through an intermediate listing room. Same engine, different data and brand.

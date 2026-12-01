@@ -46,6 +46,10 @@ VOICE_SPEED = 1.0
 TURN_TIMEOUT_SECS = 11.0
 TURN_EAGERNESS = "patient"
 MAX_DURATION_SECONDS = 900
+# Spend ceiling on the ElevenLabs side, whatever happens to /api/session: at most this many conversations at once and
+# per day for each agent (platform_settings.call_limits). Raise them here if real traffic needs it.
+AGENT_CONCURRENCY_LIMIT = 3
+DAILY_CALL_LIMIT = 60
 
 SYSTEM_TOOLS = [
     {"type": "system", "name": "language_detection", "description": "", "params": {"system_tool_type": "language_detection"}},
@@ -166,8 +170,10 @@ def build_body(prompt_text, first, client_tools, data_collection, effort=True):
         ]},
         "data_collection": data_collection,
         "auth": {"enable_auth": True},
+        "call_limits": {"agent_concurrency_limit": AGENT_CONCURRENCY_LIMIT, "daily_limit": DAILY_CALL_LIMIT},
         "privacy": {"record_voice": False},  # sin audio: ElevenLabs guarda solo el transcript  # privado: la sala entra con signed URL (/api/session)
         # La sala arranca la sesión en el idioma de la página y permite el modo texto.
+        # text_only stays: "Type instead" (shown when the microphone is denied) starts a text-only session through it.
         "overrides": {"conversation_config_override": {"agent": {"language": True}, "conversation": {"text_only": True}}},
     }
     return {"conversation_config": conversation_config, "platform_settings": platform_settings, "name": AGENT_NAME}
@@ -230,6 +236,7 @@ def verify(key, agent_id):
     print("expects_response:", {t.get("name"): t.get("expects_response") for t in tools if t.get("type") == "client"})
     print("evaluation:", [c.get("id") for c in ps.get("evaluation", {}).get("criteria", [])])
     print("data_collection:", len(ps.get("data_collection", {})), "campos · auth:", ps.get("auth", {}).get("enable_auth"), "· record_voice:", ps.get("privacy", {}).get("record_voice"))
+    print("call_limits:", ps.get("call_limits"))
     return d
 
 

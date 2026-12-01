@@ -1,9 +1,12 @@
 import type { APIRoute } from 'astro';
+import { checkSessionRequest, parseOrigins, parseSessionBody, verifyTurnstile } from '../../lib/session-guard';
 
 // On-demand: entrega una signed URL de ElevenLabs para el agente privado.
-// Dos agentes (r6): ?lang=es|en elige ELEVENLABS_AGENT_ID_ES / ELEVENLABS_AGENT_ID_EN; si no existe, el de siempre.
+// Dos agentes (r6): "lang": "es"|"en" (cuerpo JSON) elige ELEVENLABS_AGENT_ID_ES / ELEVENLABS_AGENT_ID_EN; si no existe, el de siempre.
 // Sin ELEVENLABS_API_KEY y ELEVENLABS_AGENT_ID responde { mode: "no-agent" }
 // y la sala se queda en recorrido táctil + recorrido guiado de demostración.
+// Hardening: POST only, same origin only (src/lib/session-guard.ts); the room asks for a URL only when the visitor
+// presses Talk. With TURNSTILE_SECRET_KEY set, a valid Cloudflare Turnstile token is also required.
 export const prerender = false;
 
 const env = (key: string): string | undefined => {
@@ -22,11 +25,20 @@ const json = (body: unknown, status = 200) =>
     },
   });
 
-export const GET: APIRoute = async ({ url }) => {
+export const POST: APIRoute = async ({ request, clientAddress }) => {
+  const check = checkSessionRequest(request, parseOrigins(env('SESSION_ALLOWED_ORIGINS')));
+  if (!check.ok) return json({ mode: 'error', error: check.error }, check.status);
+  const body = parseSessionBody(await request.text().catch(() => ''));
+  if (!body) return json({ mode: 'error', error: 'invalid body' }, 400);
+
   const apiKey = env('ELEVENLABS_API_KEY');
-  const lang = url.searchParams.get('lang') === 'es' ? 'ES' : url.searchParams.get('lang') === 'en' ? 'EN' : null;
-  const agentId = (lang && env(`ELEVENLABS_AGENT_ID_${lang}`)) || env('ELEVENLABS_AGENT_ID');
+  const agentId = (body.lang && env(`ELEVENLABS_AGENT_ID_${body.lang}`)) || env('ELEVENLABS_AGENT_ID');
   if (!apiKey || !agentId) return json({ mode: 'no-agent' });
+
+  const turnstileSecret = env('TURNSTILE_SECRET_KEY');
+  if (turnstileSecret && !(await verifyTurnstile(turnstileSecret, body.token, clientAddress))) {
+    return json({ mode: 'error', error: 'bot check failed' }, 403);
+  }
 
   try {
     const res = await fetch(
@@ -45,3 +57,9 @@ export const GET: APIRoute = async ({ url }) => {
     return json({ mode: 'error' }, 502);
   }
 };
+
+export const ALL: APIRoute = () =>
+  new Response(JSON.stringify({ mode: 'error', error: 'method not allowed' }), {
+    status: 405,
+    headers: { 'Content-Type': 'application/json; charset=utf-8', Allow: 'POST', 'Cache-Control': 'no-store' },
+  });

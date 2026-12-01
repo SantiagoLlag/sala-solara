@@ -5,7 +5,7 @@ import { t, esc, fmtUsd, fmtArea } from './i18n.js';
 import { createMedia, createScenes, CHAPTERS, PHOTO_GROUPS, isDesktop, PanZoom, wirePzTools } from './scenes.js';
 import { createTools } from './tools.js';
 import { createDemoTour } from './tools-demo.js';
-import { startVoice, prefetchSession, createWave, createWakeLock, isInAppBrowser } from './voice.js';
+import { startVoice, createWave, createWakeLock, isInAppBrowser } from './voice.js';
 import { buildBrief, renderBrief } from './brief.js';
 import { USER_WINS_MS, LEAD_ENABLED } from '../config.js';
 
@@ -1375,11 +1375,3 @@ window.addEventListener('pagehide', () => {
 
 applyStaticUi();
 initCover();
-
-// Deja lista la conexión (signed URL + SDK) para que "Conversar" responda rápido; se renueva cada 8 min.
-const warmVoice = () => {
-  if (!conversation && !connecting) prefetchSession(lang());
-};
-if (document.readyState === 'complete') setTimeout(warmVoice, 1200);
-else window.addEventListener('load', () => setTimeout(warmVoice, 1200), { once: true });
-setInterval(warmVoice, 8 * 60 * 1000);

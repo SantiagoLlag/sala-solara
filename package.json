@@ -7,6 +7,7 @@
     "dev": "astro dev",
     "build": "astro build && node scripts/add-gate.mjs",
     "preview": "astro preview",
+    "test": "node --test \"src/lib/*.test.ts\"",
     "media": "python3 scripts/build-media.py && python3 scripts/build-map.py"
   },
   "dependencies": {
